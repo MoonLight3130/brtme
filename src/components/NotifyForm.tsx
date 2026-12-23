@@ -1,28 +1,32 @@
 import { useEffect, useRef, useState, type FormEvent } from "react";
 import type { Phase } from "../types";
 
-const KEY = "brtme-notify";
+const STORAGE_KEY = "brtme-notify";
+const EMAIL_REGEX = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 
-function readSaved() {
+function readSavedEmail(): string {
   try {
-    return localStorage.getItem(KEY) ?? "";
+    return localStorage.getItem(STORAGE_KEY) ?? "";
   } catch {
     return "";
   }
 }
 
-function writeSaved(value: string) {
+function writeSavedEmail(value: string) {
   try {
-    if (value) localStorage.setItem(KEY, value);
-    else localStorage.removeItem(KEY);
+    if (value) localStorage.setItem(STORAGE_KEY, value);
+    else localStorage.removeItem(STORAGE_KEY);
   } catch {
-    /* private mode */
+    /* private browsing */
   }
 }
 
-const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+interface NotifyFormProps {
+  onPhase: (phase: Phase) => void;
+  onSuccessPulse?: () => void;
+}
 
-export function NotifyForm({ onPhase }: { onPhase: (phase: Phase) => void }) {
+export function NotifyForm({ onPhase, onSuccessPulse }: NotifyFormProps) {
   const [email, setEmail] = useState("");
   const [saved, setSaved] = useState("");
   const [error, setError] = useState("");
@@ -31,7 +35,7 @@ export function NotifyForm({ onPhase }: { onPhase: (phase: Phase) => void }) {
   const doneRef = useRef(false);
 
   useEffect(() => {
-    const existing = readSaved();
+    const existing = readSavedEmail();
     if (existing) {
       doneRef.current = true;
       setSaved(existing);
@@ -39,38 +43,40 @@ export function NotifyForm({ onPhase }: { onPhase: (phase: Phase) => void }) {
     }
   }, [onPhase]);
 
-  function focus() {
+  function handleFocus() {
     if (!doneRef.current) onPhase("listening");
   }
 
-  function blur() {
+  function handleBlur() {
     window.setTimeout(() => {
       if (!doneRef.current) onPhase("standby");
     }, 180);
   }
 
-  function submit(event: FormEvent) {
+  function handleSubmit(event: FormEvent) {
     event.preventDefault();
-    const next = email.trim();
-    if (!EMAIL.test(next)) {
-      setError("Enter a valid email address.");
+    const trimmed = email.trim();
+    if (!EMAIL_REGEX.test(trimmed)) {
+      setError("Please enter a valid email address.");
       setShake(true);
       window.setTimeout(() => setShake(false), 460);
       return;
     }
+
     setError("");
     setBusy(true);
     window.setTimeout(() => {
-      writeSaved(next);
+      writeSavedEmail(trimmed);
       doneRef.current = true;
-      setSaved(next);
+      setSaved(trimmed);
       setBusy(false);
       onPhase("reserved");
-    }, 680);
+      onSuccessPulse?.();
+    }, 640);
   }
 
-  function reset() {
-    writeSaved("");
+  function handleReset() {
+    writeSavedEmail("");
     doneRef.current = false;
     setSaved("");
     setEmail("");
@@ -80,16 +86,16 @@ export function NotifyForm({ onPhase }: { onPhase: (phase: Phase) => void }) {
 
   if (saved) {
     return (
-      <div className="form-slot reveal d6" id="notify">
-        <div className="ok" role="status">
-          <span className="sig-node ok-node" aria-hidden="true" />
-          <div>
-            <p className="ok-title">You're on the list</p>
-            <p className="ok-mail">{saved}</p>
-            <p className="ok-sub">
-              One note, when we open.
-              <button type="button" className="text-btn" onClick={reset}>
-                Use a different email
+      <div className="notify-block" id="notify">
+        <div className="notify-confirmed" role="status">
+          <span className="confirmed-dot" aria-hidden="true" />
+          <div className="confirmed-copy">
+            <p className="confirmed-title">Signal locked — you’re on the list.</p>
+            <p className="confirmed-mail">{saved}</p>
+            <p className="confirmed-sub">
+              We’ll notify you the moment BR Technology goes live.
+              <button type="button" className="reset-link" onClick={handleReset}>
+                Change email
               </button>
             </p>
           </div>
@@ -99,21 +105,22 @@ export function NotifyForm({ onPhase }: { onPhase: (phase: Phase) => void }) {
   }
 
   return (
-    <form className="form-slot reveal d6" id="notify" onSubmit={submit} noValidate>
-      <label className="sr" htmlFor="email">
+    <form className="notify-block" id="notify" onSubmit={handleSubmit} noValidate>
+      <p className="notify-label">STAY CONNECTED</p>
+      <label className="sr-only" htmlFor="email-input">
         Email address
       </label>
-      <div className={`mail ${error ? "invalid" : ""} ${shake ? "shake" : ""}`}>
-        <span className="field-node" aria-hidden="true" />
+      <div className={`notify-field ${error ? "is-invalid" : ""} ${shake ? "is-shaking" : ""}`}>
+        <span className="field-indicator" aria-hidden="true" />
         <input
-          id="email"
+          id="email-input"
           name="email"
           type="email"
           inputMode="email"
           autoComplete="email"
           autoCapitalize="none"
           spellCheck={false}
-          placeholder="Email address"
+          placeholder="Enter your email for launch access"
           maxLength={120}
           value={email}
           aria-invalid={error ? true : undefined}
@@ -122,24 +129,24 @@ export function NotifyForm({ onPhase }: { onPhase: (phase: Phase) => void }) {
             setEmail(event.target.value);
             if (error) setError("");
           }}
-          onFocus={focus}
-          onBlur={blur}
+          onFocus={handleFocus}
+          onBlur={handleBlur}
         />
-        <button className="notify-btn" type="submit" disabled={busy}>
+        <button className="notify-cta" type="submit" disabled={busy}>
           {busy ? (
             <>
-              <span className="spinner" aria-hidden="true" />
-              <span>Saving</span>
+              <span className="cta-spinner" aria-hidden="true" />
+              <span>Connecting</span>
             </>
           ) : (
             <>
-              <span>Notify me</span>
-              <svg viewBox="0 0 14 14" aria-hidden="true">
+              <span>Stay Connected</span>
+              <svg viewBox="0 0 16 16" aria-hidden="true">
                 <path
-                  d="M2 7h10M8 3l4 4-4 4"
+                  d="M3 8h10M9 4l4 4-4 4"
                   fill="none"
                   stroke="currentColor"
-                  strokeWidth="1.6"
+                  strokeWidth="1.75"
                   strokeLinecap="round"
                   strokeLinejoin="round"
                 />
@@ -148,8 +155,8 @@ export function NotifyForm({ onPhase }: { onPhase: (phase: Phase) => void }) {
           )}
         </button>
       </div>
-      <p id="email-hint" className={`hint ${error ? "is-error" : ""}`} role={error ? "alert" : undefined}>
-        {error || "One email when we launch. Nothing else."}
+      <p id="email-hint" className={`notify-hint ${error ? "is-error" : ""}`} role={error ? "alert" : undefined}>
+        {error || "Receive a single launch dispatch. No spam, ever."}
       </p>
     </form>
   );
