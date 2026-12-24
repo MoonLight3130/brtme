@@ -216,7 +216,10 @@ export function useSiteInteractions() {
 
     /* ---------- Expanding service panels ---------- */
     const panels = Array.from(document.querySelectorAll<HTMLElement>('.panel'));
-    const activatePanel = (panel: HTMLElement) => {
+    let hoverSuppressedPanel: HTMLElement | null = null;
+    let focusActivatedPanel: HTMLElement | null = null;
+    let focusActivatedAt = 0;
+    const setActivePanel = (panel: HTMLElement | null) => {
       panels.forEach((candidate) => {
         const isActive = candidate === panel;
         candidate.classList.toggle('active', isActive);
@@ -226,12 +229,41 @@ export function useSiteInteractions() {
         );
       });
     };
+    const activatePanel = (panel: HTMLElement) => setActivePanel(panel);
     panels.forEach((panel) => {
       const toggle = panel.querySelector<HTMLElement>('.panel-toggle');
-      if (finePointer) onElement(panel, 'mouseenter', () => activatePanel(panel));
+      if (finePointer) {
+        onElement(panel, 'mouseenter', () => {
+          if (panel !== hoverSuppressedPanel) activatePanel(panel);
+        });
+        onElement(panel, 'mouseleave', () => {
+          if (hoverSuppressedPanel === panel) hoverSuppressedPanel = null;
+        });
+      }
       if (toggle) {
-        onElement(toggle, 'focus', () => activatePanel(panel));
+        onElement(toggle, 'focus', () => {
+          // A click that closes the panel also focuses its toggle. Do not let
+          // that same hover/focus state immediately reopen it; a later click,
+          // or leaving and re-entering, is an intentional reopen.
+          if (!(panel === hoverSuppressedPanel && panel.matches(':hover'))) {
+            if (!panel.classList.contains('active')) {
+              focusActivatedPanel = panel;
+              focusActivatedAt = performance.now();
+            }
+            activatePanel(panel);
+          }
+        });
         onElement(toggle, 'click', () => {
+          const wasActive = panel.classList.contains('active');
+          const justFocusActivated =
+            focusActivatedPanel === panel && performance.now() - focusActivatedAt < 700;
+          focusActivatedPanel = null;
+          if (wasActive && !justFocusActivated) {
+            hoverSuppressedPanel = panel;
+            setActivePanel(null);
+            return;
+          }
+          hoverSuppressedPanel = null;
           activatePanel(panel);
           if (window.matchMedia('(max-width: 900px)').matches) {
             nextFrame(() => {
@@ -249,7 +281,7 @@ export function useSiteInteractions() {
         const target = link.dataset.activate
           ? document.getElementById(link.dataset.activate)
           : null;
-        if (target) activatePanel(target);
+        if (target) { hoverSuppressedPanel = null; activatePanel(target); }
       });
     });
 
@@ -292,7 +324,7 @@ export function useSiteInteractions() {
     }
 
     /* ---------- Subtle 3D tilt on service visuals ---------- */
-    if (finePointer && !reduced) {
+    if (finePointer && !reduced && window.matchMedia('(min-width: 901px)').matches) {
       document.querySelectorAll<HTMLElement>('[data-tilt]').forEach((el) => {
         const parent = el.closest<HTMLElement>('.panel');
         if (!parent) return;
