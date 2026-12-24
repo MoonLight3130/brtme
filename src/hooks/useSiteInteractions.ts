@@ -91,20 +91,31 @@ export function useSiteInteractions() {
       el.classList.add('split');
     });
 
+    /* ---------- Hero video: respect reduced motion ---------- */
+    const pauseHeroVideo = () => {
+      const v = document.getElementById('hero-video') as HTMLVideoElement | null;
+      if (v && reduced) { v.removeAttribute('autoplay'); v.pause(); }
+    };
+    pauseHeroVideo();
+    const heroVideoObserver = new MutationObserver(pauseHeroVideo);
+    heroVideoObserver.observe(document.body, { childList: true, subtree: true });
+    cleanups.push(() => heroVideoObserver.disconnect());
+
     /* ---------- Header morph + hero parallax ---------- */
     const header = document.getElementById('site-header');
-    const heroImg = document.getElementById('hero-img');
+    const heroVideo = () => document.getElementById('hero-video') as HTMLVideoElement | null;
     let ticking = false;
     const onScroll = () => {
       const y = window.scrollY;
       header?.classList.toggle('scrolled', y > 40);
-      if (!reduced && heroImg && y < window.innerHeight * 1.2) {
+      const video = heroVideo();
+      if (!reduced && video && y < window.innerHeight * 1.2) {
         if (y > 0) {
-          heroImg.classList.add('parallax');
-          heroImg.style.transform = `scale(1.06) translateY(${y * 0.05}px)`;
+          video.classList.add('parallax');
+          video.style.transform = `scale(1.04) translateY(${y * 0.04}px)`;
         } else {
-          heroImg.classList.remove('parallax');
-          heroImg.style.transform = '';
+          video.classList.remove('parallax');
+          video.style.transform = '';
         }
       }
       ticking = false;

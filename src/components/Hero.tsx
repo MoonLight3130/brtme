@@ -1,12 +1,48 @@
-import { images } from '../assets/images';
-import type { CSSProperties } from 'react';
+import { useEffect, useState, type CSSProperties } from 'react';
+import { loadHeroPoster, loadHeroVideo } from '../assets/heroMedia';
 
 export default function Hero() {
+  const [posterUrl, setPosterUrl] = useState<string>();
+  const [videoUrl, setVideoUrl] = useState<string>();
+
+  useEffect(() => {
+    let cancelled = false;
+    const urls: string[] = [];
+    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    loadHeroPoster()
+      .then((url) => { urls.push(url); if (!cancelled) setPosterUrl(url); })
+      .catch(() => undefined);
+    if (!reduced) {
+      loadHeroVideo()
+        .then((url) => { urls.push(url); if (!cancelled) setVideoUrl(url); })
+        .catch(() => undefined);
+    }
+    return () => { cancelled = true; urls.forEach((url) => URL.revokeObjectURL(url)); };
+  }, []);
+
   return (
         <div className="hero" id="top">
+          {posterUrl && (
+            <img className="hero-poster" src={posterUrl} alt="" aria-hidden="true" />
+          )}
+          {videoUrl && (
+            <video
+              className="hero-video"
+              id="hero-video"
+              autoPlay
+              muted
+              loop
+              playsInline
+              preload="auto"
+              poster={posterUrl}
+              src={videoUrl}
+              aria-hidden="true"
+              tabIndex={-1}
+            />
+          )}
+          <div className="hero-overlay" aria-hidden="true"></div>
           <div className="wrap hero-inner">
-            <div className="hero-grid">
-              <div>
+            <div className="hero-copy">
                 <p className="eyebrow rv"><span className="sq"></span>BR Technology — Middle East</p>
                 <h1 data-split>Intelligent infrastructure for <span className="grad-text">connected businesses.</span></h1>
                 <p className="hero-sub rv" style={{ '--d': '.3s' } as CSSProperties}>We integrate <strong>digital infrastructure, data center facilities and building technology</strong> — consultancy, design, engineering, implementation and lifecycle management, end to end.</p>
@@ -19,17 +55,6 @@ export default function Hero() {
                 <div className="hero-tags rv" style={{ '--d': '.54s' } as CSSProperties} aria-label="Focus areas">
                   <span>AI-Ready Data Centers</span><span>Smart Buildings</span><span>Cybersecurity</span><span>Critical Infrastructure</span>
                 </div>
-              </div>
-              <div className="hero-media">
-                <div className="hero-frame">
-                  <img id="hero-img" src={images.image01} alt="A smart high-rise tower at dusk with an illuminated data center core and connected buildings around it" width="1045" height="1296" />
-                </div>
-                <div className="hero-badge">
-                  <span className="pulse" aria-hidden="true"></span>
-                  <span><strong>Design. Integrate. Deliver.</strong>
-                  <span>Intelligent infrastructure, digital transformation and sustainable innovation — from one accountable team.</span></span>
-                </div>
-              </div>
             </div>
           </div>
         </div>
