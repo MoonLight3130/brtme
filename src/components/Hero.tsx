@@ -108,7 +108,7 @@ export default function Hero() {
 
           <div className="hero-tags rv" style={{ '--d': '.54s' } as CSSProperties} aria-label="Focus areas">
 
-            <span>AI-Ready Data Centers</span><span>Smart Buildings</span><span>Cybersecurity</span><span>Critical Infrastructure</span>
+            <span>AI-Ready Data Centers</span><span>Smart Buildings</span><span className="hero-tag-mobile">Cybersecurity</span><span>Critical Infrastructure</span>
 
           </div>
 

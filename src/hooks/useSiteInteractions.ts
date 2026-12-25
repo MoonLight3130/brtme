@@ -188,7 +188,7 @@ export function useSiteInteractions() {
             io.unobserve(entry.target);
           }
         });
-      }, { threshold: 0.05, rootMargin: '0px 0px 12% 0px' });
+      }, { threshold: 0.01, rootMargin: '80px 0px 18% 0px' });
       revealEls.forEach((el) => io.observe(el));
       cleanups.push(() => io.disconnect());
     } else {
