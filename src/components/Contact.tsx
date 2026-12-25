@@ -35,27 +35,33 @@ export default function Contact() {
             </div>
 
             <div className="field-row">
+              <div className="field" data-field="phone">
+                <label htmlFor="f-phone">Contact number <span className="req">*</span></label>
+                <input id="f-phone" name="phone" type="tel" autoComplete="tel" placeholder="+971 50 000 0000" />
+                <p className="error" role="alert">Please enter a valid contact number.</p>
+              </div>
               <div className="field" data-field="company">
-                <label htmlFor="f-company">Company <span className="opt"></span></label>
+                <label htmlFor="f-company">Company <span className="opt">(optional)</span></label>
                 <input id="f-company" name="company" type="text" autoComplete="organization" placeholder="Your organisation" />
                 <p className="error" role="alert">Please enter your company name.</p>
               </div>
-              <div className="field" data-field="service">
-                <label htmlFor="f-service">Service needed <span className="req">*</span></label>
-                <select id="f-service" name="service">
-                  <option value="">Select a service…</option>
-                  <option>Network & Wireless</option>
-                  <option>Data Center Design & Build</option>
-                  <option>Digital Infrastructure & ICT</option>
-                  <option>Cybersecurity</option>
-                  <option>Structured Cabling</option>
-                  <option>Physical Security</option>
-                  <option>AV, IPTV & Control Rooms</option>
-                  <option>Smart Building & Hospitality</option>
-                  <option>Not sure yet, please advise</option>
-                </select>
-                <p className="error" role="alert">Please choose a service.</p>
-              </div>
+            </div>
+
+            <div className="field" data-field="service">
+              <label htmlFor="f-service">Service needed <span className="req">*</span></label>
+              <select id="f-service" name="service">
+                <option value="">Select a service…</option>
+                <option>Network & Wireless</option>
+                <option>Data Center Design & Build</option>
+                <option>Digital Infrastructure & ICT</option>
+                <option>Cybersecurity</option>
+                <option>Structured Cabling</option>
+                <option>Physical Security</option>
+                <option>AV, IPTV & Control Rooms</option>
+                <option>Smart Building & Hospitality</option>
+                <option>Not sure yet, please advise</option>
+              </select>
+              <p className="error" role="alert">Please choose a service.</p>
             </div>
 
             <div className="field" data-field="message">

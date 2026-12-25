@@ -1,6 +1,6 @@
 import { useEffect } from 'react';
 
-type FieldKey = 'name' | 'email' | 'company' | 'service' | 'message';
+type FieldKey = 'name' | 'email' | 'phone' | 'company' | 'service' | 'message';
 type FieldElement = HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement;
 
 /**
@@ -355,6 +355,7 @@ export function useSiteInteractions() {
     const inputs: Record<FieldKey, FieldElement | null> = {
       name: document.getElementById('f-name') as HTMLInputElement | null,
       email: document.getElementById('f-email') as HTMLInputElement | null,
+      phone: document.getElementById('f-phone') as HTMLInputElement | null,
       company: document.getElementById('f-company') as HTMLInputElement | null,
       service: serviceSelect,
       message: document.getElementById('f-message') as HTMLTextAreaElement | null,
@@ -362,6 +363,10 @@ export function useSiteInteractions() {
     const validators: Record<FieldKey, (value: string) => boolean> = {
       name: (value) => value.trim().length >= 2,
       email: (value) => /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(value.trim()),
+      phone: (value) => {
+        const trimmed = value.trim();
+        return /^[+\d][\d\s()-]{6,}$/.test(trimmed) && (trimmed.match(/\d/g)?.length ?? 0) >= 7;
+      },
       company: () => true,
       service: (value) => value.trim().length > 0,
       message: (value) => {
@@ -431,6 +436,7 @@ export function useSiteInteractions() {
 
         const name = inputs.name?.value.trim() ?? '';
         const email = inputs.email?.value.trim() ?? '';
+        const phone = inputs.phone?.value.trim() ?? '';
         const company = inputs.company?.value.trim() ?? '';
         const service = inputs.service?.value.trim() ?? '';
         const message = inputs.message?.value.trim() ?? '';
@@ -438,6 +444,7 @@ export function useSiteInteractions() {
         const rows: Array<[string, string]> = [
           ['Name', name],
           ['Business email', email],
+          ['Contact number', phone],
           ['Company', company],
           ['Service needed', service],
           ['About the project', message],
