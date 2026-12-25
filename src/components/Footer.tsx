@@ -34,25 +34,25 @@ export default function Footer() {
             <nav aria-label="Services">
               <h3>Services <sup>8</sup></h3>
               <ul>
-                <li><a href="#service-digital" data-activate="service-digital" data-service-link="Digital Infrastructure &amp; ICT">Digital Infrastructure &amp; ICT</a></li>
-                <li><a href="#service-network" data-activate="service-network" data-service-link="Network &amp; Wireless">Network &amp; Wireless</a></li>
+                <li><a href="#service-digital" data-activate="service-digital" data-service-link="Digital Infrastructure & ICT">Digital Infrastructure & ICT</a></li>
+                <li><a href="#service-network" data-activate="service-network" data-service-link="Network & Wireless">Network & Wireless</a></li>
                 <li><a href="#service-cyber" data-activate="service-cyber" data-service-link="Cybersecurity">Cybersecurity</a></li>
                 <li><a href="#service-cabling" data-activate="service-cabling" data-service-link="Structured Cabling">Structured Cabling</a></li>
-                <li><a href="#service-datacentre" data-activate="service-datacentre" data-service-link="Data Center Design &amp; Build">Data Center Design &amp; Build</a></li>
+                <li><a href="#service-datacentre" data-activate="service-datacentre" data-service-link="Data Center Design & Build">Data Center Design & Build</a></li>
                 <li><a href="#service-physical" data-activate="service-physical" data-service-link="Physical Security">Physical Security</a></li>
-                <li><a href="#service-av" data-activate="service-av" data-service-link="AV, IPTV &amp; Control Rooms">AV, IPTV &amp; Control Rooms</a></li>
-                <li><a href="#service-smart" data-activate="service-smart" data-service-link="Smart Building &amp; Hospitality">Smart Building &amp; Hospitality</a></li>
+                <li><a href="#service-av" data-activate="service-av" data-service-link="AV, IPTV & Control Rooms">AV, IPTV & Control Rooms</a></li>
+                <li><a href="#service-smart" data-activate="service-smart" data-service-link="Smart Building & Hospitality">Smart Building & Hospitality</a></li>
               </ul>
             </nav>
             <nav aria-label="Sectors">
               <h3>Sectors <sup>6</sup></h3>
               <ul>
                 <li><a href="#sectors">Hospitality</a></li>
-                <li><a href="#sectors">Government &amp; Utilities</a></li>
-                <li><a href="#sectors">Data Centers &amp; Cloud</a></li>
-                <li><a href="#sectors">Enterprise &amp; Fintech</a></li>
-                <li><a href="#sectors">Smart Buildings &amp; Campuses</a></li>
-                <li><a href="#sectors">Aviation &amp; Oil &amp; Gas</a></li>
+                <li><a href="#sectors">Government & Utilities</a></li>
+                <li><a href="#sectors">Data Centers & Cloud</a></li>
+                <li><a href="#sectors">Enterprise & Fintech</a></li>
+                <li><a href="#sectors">Smart Buildings & Campuses</a></li>
+                <li><a href="#sectors">Aviation & Oil & Gas</a></li>
               </ul>
             </nav>
           </div>

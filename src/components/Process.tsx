@@ -17,7 +17,7 @@ export default function Process() {
               <div className="step rv" style={{ '--d': '.12s' } as CSSProperties}><div className="s-num">03</div><h3>Engineer</h3><p>Detailed engineering, vendor alignment and build-to-spec solution configuration.</p><span className="s-bar"></span></div>
               <div className="step rv"><div className="s-num">04</div><h3>Implement</h3><p>Project-managed installation and integration across every technology package.</p><span className="s-bar"></span></div>
               <div className="step rv" style={{ '--d': '.06s' } as CSSProperties}><div className="s-num">05</div><h3>Commission</h3><p>Testing, commissioning and handover with documentation your team can run on.</p><span className="s-bar"></span></div>
-              <div className="step rv" style={{ '--d': '.12s' } as CSSProperties}><div className="s-num">06</div><h3>Operate &amp; Support</h3><p>24/7 maintenance, DC operations, monitoring and lifecycle management.</p><span className="s-bar"></span></div>
+              <div className="step rv" style={{ '--d': '.12s' } as CSSProperties}><div className="s-num">06</div><h3>Operate & Support</h3><p>24/7 maintenance, DC operations, monitoring and lifecycle management.</p><span className="s-bar"></span></div>
             </div>
           </div>
         </section>

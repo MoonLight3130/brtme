@@ -184,31 +184,31 @@ export default function Header() {
             <div className="menu-group">
               <h3>Services <sup>8</sup></h3>
               <ul>
-                <li><a href="#service-digital" data-activate="service-digital" data-service-link="Digital Infrastructure &amp; ICT">Digital Infrastructure &amp; ICT <span className="idx">01</span></a></li>
-                <li><a href="#service-network" data-activate="service-network" data-service-link="Network &amp; Wireless">Network &amp; Wireless <span className="idx">02</span></a></li>
+                <li><a href="#service-digital" data-activate="service-digital" data-service-link="Digital Infrastructure & ICT">Digital Infrastructure & ICT <span className="idx">01</span></a></li>
+                <li><a href="#service-network" data-activate="service-network" data-service-link="Network & Wireless">Network & Wireless <span className="idx">02</span></a></li>
                 <li><a href="#service-cyber" data-activate="service-cyber" data-service-link="Cybersecurity">Cybersecurity <span className="idx">03</span></a></li>
                 <li><a href="#service-cabling" data-activate="service-cabling" data-service-link="Structured Cabling">Structured Cabling <span className="idx">04</span></a></li>
-                <li><a href="#service-datacentre" data-activate="service-datacentre" data-service-link="Data Center Design &amp; Build">Data Center Design &amp; Build <span className="idx">05</span></a></li>
+                <li><a href="#service-datacentre" data-activate="service-datacentre" data-service-link="Data Center Design & Build">Data Center Design & Build <span className="idx">05</span></a></li>
                 <li><a href="#service-physical" data-activate="service-physical" data-service-link="Physical Security">Physical Security <span className="idx">06</span></a></li>
-                <li><a href="#service-av" data-activate="service-av" data-service-link="AV, IPTV &amp; Control Rooms">AV, IPTV &amp; Control Rooms <span className="idx">07</span></a></li>
-                <li><a href="#service-smart" data-activate="service-smart" data-service-link="Smart Building &amp; Hospitality">Smart Building &amp; Hospitality <span className="idx">08</span></a></li>
+                <li><a href="#service-av" data-activate="service-av" data-service-link="AV, IPTV & Control Rooms">AV, IPTV & Control Rooms <span className="idx">07</span></a></li>
+                <li><a href="#service-smart" data-activate="service-smart" data-service-link="Smart Building & Hospitality">Smart Building & Hospitality <span className="idx">08</span></a></li>
               </ul>
             </div>
             <div className="menu-group">
               <h3>Sectors <sup>6</sup></h3>
               <ul>
                 <li><a href="#sectors">Hospitality <span className="idx">01</span></a></li>
-                <li><a href="#sectors">Government &amp; Utilities <span className="idx">02</span></a></li>
-                <li><a href="#sectors">Data Centers &amp; Cloud <span className="idx">03</span></a></li>
-                <li><a href="#sectors">Enterprise &amp; Fintech <span className="idx">04</span></a></li>
-                <li><a href="#sectors">Smart Buildings &amp; Campuses <span className="idx">05</span></a></li>
-                <li><a href="#sectors">Aviation &amp; Oil &amp; Gas <span className="idx">06</span></a></li>
+                <li><a href="#sectors">Government & Utilities <span className="idx">02</span></a></li>
+                <li><a href="#sectors">Data Centers & Cloud <span className="idx">03</span></a></li>
+                <li><a href="#sectors">Enterprise & Fintech <span className="idx">04</span></a></li>
+                <li><a href="#sectors">Smart Buildings & Campuses <span className="idx">05</span></a></li>
+                <li><a href="#sectors">Aviation & Oil & Gas <span className="idx">06</span></a></li>
               </ul>
             </div>
             <div className="menu-group">
               <h3>Company</h3>
               <ul>
-                <li><a href="#about">Vision &amp; Mission <span className="idx">↗</span></a></li>
+                <li><a href="#about">Vision & Mission <span className="idx">↗</span></a></li>
                 <li><a href="#process">How We Deliver <span className="idx">↗</span></a></li>
                 <li><a href="#projects">Delivered Projects <span className="idx">↗</span></a></li>
                 <li><a href="#partners">Technology Ecosystem <span className="idx">↗</span></a></li>

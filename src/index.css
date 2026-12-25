@@ -1,3 +1,19 @@
+@font-face {
+  font-family: "NormalAmp";
+  src: local("Arial"), local("Helvetica Neue"), local("Segoe UI"), local("Roboto"), local("Liberation Sans"), local("DejaVu Sans");
+  font-weight: 100 500;
+  font-style: normal;
+  unicode-range: U+0026;
+}
+
+@font-face {
+  font-family: "NormalAmp";
+  src: local("Arial Bold"), local("Helvetica Neue Bold"), local("Segoe UI Semibold"), local("Segoe UI Bold"), local("Roboto Bold"), local("Liberation Sans Bold"), local("DejaVu Sans Bold");
+  font-weight: 600 900;
+  font-style: normal;
+  unicode-range: U+0026;
+}
+
 :root {
   --navy: #03102e;
   --navy-2: #061a45;
@@ -31,7 +47,7 @@ body {
   margin: 0;
   color: var(--ink);
   background: var(--paper);
-  font-family: "Archivo", system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-family: "NormalAmp", "Archivo", system-ui, -apple-system, "Segoe UI", sans-serif;
   font-size: 17px;
   line-height: 1.6;
   -webkit-font-smoothing: antialiased;

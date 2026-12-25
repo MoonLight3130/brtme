@@ -44,14 +44,14 @@ export default function Contact() {
                     <label htmlFor="f-service">Service needed <span className="req">*</span></label>
                     <select id="f-service" name="service">
                       <option value="">Select a service…</option>
-                      <option>Digital Infrastructure &amp; ICT</option>
-                      <option>Network &amp; Wireless</option>
+                      <option>Digital Infrastructure & ICT</option>
+                      <option>Network & Wireless</option>
                       <option>Cybersecurity</option>
                       <option>Structured Cabling</option>
-                      <option>Data Center Design &amp; Build</option>
+                      <option>Data Center Design & Build</option>
                       <option>Physical Security</option>
-                      <option>AV, IPTV &amp; Control Rooms</option>
-                      <option>Smart Building &amp; Hospitality</option>
+                      <option>AV, IPTV & Control Rooms</option>
+                      <option>Smart Building & Hospitality</option>
                       <option>Not sure yet — advise me</option>
                     </select>
                     <p className="error" role="alert">Please choose a service.</p>
