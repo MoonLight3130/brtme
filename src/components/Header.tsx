@@ -153,9 +153,9 @@ export default function Header() {
           </a>
           <nav aria-label="Primary">
             <ul className="nav-links">
+              <li><a href="#about" data-nav="about">About</a></li>
               <li><a href="#services" data-nav="services">Services</a></li>
               <li><a href="#projects" data-nav="projects">Projects</a></li>
-              <li><a href="#about" data-nav="about">About</a></li>
               <li><a href="#sectors" data-nav="sectors">Sectors</a></li>
               <li><a href="#partners" data-nav="partners">Ecosystem</a></li>
             </ul>
@@ -174,9 +174,9 @@ export default function Header() {
             <div className="menu-group">
               <h3>Explore</h3>
               <ul className="big">
-                <li><a href="#services">Services <span className="idx">01</span></a></li>
-                <li><a href="#projects">Projects <span className="idx">02</span></a></li>
-                <li><a href="#about">About <span className="idx">03</span></a></li>
+                <li><a href="#about">About <span className="idx">01</span></a></li>
+                <li><a href="#services">Services <span className="idx">02</span></a></li>
+                <li><a href="#projects">Projects <span className="idx">03</span></a></li>
                 <li><a href="#sectors">Sectors <span className="idx">04</span></a></li>
                 <li><a href="#contact">Contact <span className="idx">05</span></a></li>
               </ul>
@@ -195,14 +195,13 @@ export default function Header() {
               </ul>
             </div>
             <div className="menu-group">
-              <h3>Sectors <sup>6</sup></h3>
+              <h3>Sectors <sup>5</sup></h3>
               <ul>
-                <li><a href="#sectors">Hospitality <span className="idx">01</span></a></li>
-                <li><a href="#sectors">Government & Utilities <span className="idx">02</span></a></li>
-                <li><a href="#sectors">Data Centers & Cloud <span className="idx">03</span></a></li>
-                <li><a href="#sectors">Enterprise & Fintech <span className="idx">04</span></a></li>
-                <li><a href="#sectors">Smart Buildings & Campuses <span className="idx">05</span></a></li>
-                <li><a href="#sectors">Aviation & Oil & Gas <span className="idx">06</span></a></li>
+                <li><a href="#sectors">Enterprise <span className="idx">01</span></a></li>
+                <li><a href="#sectors">Government <span className="idx">02</span></a></li>
+                <li><a href="#sectors">Banking &amp; Finance <span className="idx">03</span></a></li>
+                <li><a href="#sectors">Data Centers &amp; Hyperscalers <span className="idx">04</span></a></li>
+                <li><a href="#sectors">Hospitality &amp; Healthcare <span className="idx">05</span></a></li>
               </ul>
             </div>
             <div className="menu-group">

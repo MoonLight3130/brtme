@@ -45,14 +45,13 @@ export default function Footer() {
               </ul>
             </nav>
             <nav aria-label="Sectors">
-              <h3>Sectors <sup>6</sup></h3>
+              <h3>Sectors <sup>5</sup></h3>
               <ul>
-                <li><a href="#sectors">Hospitality</a></li>
-                <li><a href="#sectors">Government & Utilities</a></li>
-                <li><a href="#sectors">Data Centers & Cloud</a></li>
-                <li><a href="#sectors">Enterprise & Fintech</a></li>
-                <li><a href="#sectors">Smart Buildings & Campuses</a></li>
-                <li><a href="#sectors">Aviation & Oil & Gas</a></li>
+                <li><a href="#sectors">Enterprise</a></li>
+                <li><a href="#sectors">Government</a></li>
+                <li><a href="#sectors">Banking &amp; Finance</a></li>
+                <li><a href="#sectors">Data Centers &amp; Hyperscalers</a></li>
+                <li><a href="#sectors">Hospitality &amp; Healthcare</a></li>
               </ul>
             </nav>
           </div>
