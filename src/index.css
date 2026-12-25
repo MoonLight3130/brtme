@@ -2219,12 +2219,10 @@ footer ul a:hover {
   -webkit-text-stroke: 1.5px rgba(140, 190, 255, .4);
   white-space: nowrap;
   text-align: center;
-  transform: translateY(.16em);
   user-select: none;
 }
 
 .footer-bottom {
-  border-top: 1px solid var(--line-dark);
   padding: 24px 0 34px;
   display: flex;
   flex-wrap: wrap;

@@ -21,7 +21,7 @@ export default function Projects() {
             <p className="pr-metric">1000+ keys · 1,800 IPTV endpoints · 2,500 speakers</p>
             <h3>Jewel of the Creek · Phase 1</h3>
             <p className="pr-scope">Turnkey ICT for a 1000+ key hotel across five buildings: converged network architecture, HITV/IPTV and broadcast infrastructure, ballroom and meeting-room AV with complete automation, centralized background music, physical security and access control.</p>
-            <span className="pr-tags"><span>Converged Network</span><span>IPTV / HITV</span><span>AV & BGM</span><span>Physical Security</span></span>
+            <span className="pr-tags"><span>Converged Network</span><span>IPTV / HITV</span><span>AV & BGM</span><span></span></span>
           </a>
 
           <a className="proj rv" style={{ '--d': '.08s' } as CSSProperties} href="#contact" data-service-link="Cybersecurity">
@@ -31,7 +31,7 @@ export default function Projects() {
             <p className="pr-metric">City-wide substation monitoring</p>
             <h3>DEWA Cyber Security Operations Hub</h3>
             <p className="pr-scope">Complete design and build including fit-out, with immersive narrow-pixel LED dashboards monitoring city-wide substations.</p>
-            <span className="pr-tags"><span>Security Operations</span><span>LED Dashboards</span><span>Design & Build</span></span>
+            <span className="pr-tags"><span>Security</span><span>LED Dashboards</span><span>Design & Build</span></span>
           </a>
 
           <a className="proj rv" href="#contact" data-service-link="Data Center Design & Build">
