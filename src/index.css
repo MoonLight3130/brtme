@@ -87,7 +87,7 @@ p {
 }
 
 section {
-  scroll-margin-top: 104px
+  scroll-margin-top: 0
 }
 
 .skip {
@@ -634,7 +634,7 @@ header.scrolled .header-bar {
 .hero-inner {
   position: relative;
   z-index: 1;
-  padding: clamp(140px, 17vh, 184px) 0 clamp(56px, 8vh, 84px)
+  padding: clamp(116px, 14vh, 148px) 0 clamp(40px, 6vh, 64px)
 }
 
 .hero-copy {
@@ -752,7 +752,7 @@ header.scrolled .header-bar {
   grid-template-columns: 1fr 400px;
   gap: 40px;
   align-items: end;
-  margin-bottom: clamp(44px, 6vh, 68px)
+  margin-bottom: clamp(28px, 4vh, 44px)
 }
 
 .section-head h2 {
@@ -771,7 +771,7 @@ header.scrolled .header-bar {
 /* ---------- About / vision ---------- */
 .about {
   background: var(--white);
-  padding: clamp(84px, 12vh, 140px) 0
+  padding: clamp(92px, 10vh, 104px) 0 clamp(48px, 6.5vh, 80px)
 }
 
 .about-grid {
@@ -873,7 +873,7 @@ header.scrolled .header-bar {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   border-top: 1px solid var(--line);
-  margin-top: clamp(56px, 8vh, 88px)
+  margin-top: clamp(36px, 5vh, 56px)
 }
 
 .stat {
@@ -923,7 +923,7 @@ header.scrolled .header-bar {
 /* ---------- Services: expanding panels ---------- */
 .services {
   color: #fff;
-  padding: clamp(84px, 12vh, 140px) 0 clamp(84px, 12vh, 132px);
+  padding: clamp(92px, 10vh, 104px) 0 clamp(48px, 6.5vh, 80px);
   position: relative;
   overflow: hidden;
   background:
@@ -1189,7 +1189,7 @@ header.scrolled .header-bar {
 /* ---------- Process ---------- */
 .process {
   background: var(--paper);
-  padding: clamp(84px, 12vh, 140px) 0
+  padding: clamp(92px, 10vh, 104px) 0 clamp(48px, 6.5vh, 80px)
 }
 
 .steps {
@@ -1249,7 +1249,7 @@ header.scrolled .header-bar {
 /* ---------- Projects ---------- */
 .projects {
   color: #fff;
-  padding: clamp(84px, 12vh, 140px) 0;
+  padding: clamp(92px, 10vh, 104px) 0 clamp(48px, 6.5vh, 80px);
   position: relative;
   overflow: hidden;
   isolation: isolate;
@@ -1633,7 +1633,7 @@ header.scrolled .header-bar {
 /* ---------- Sectors ---------- */
 .sectors {
   background: var(--paper);
-  padding: clamp(84px, 12vh, 140px) 0
+  padding: clamp(92px, 10vh, 104px) 0 clamp(48px, 6.5vh, 80px)
 }
 
 .ind-list {
@@ -1740,7 +1740,7 @@ header.scrolled .header-bar {
 /* ---------- Partner ecosystem ---------- */
 .partners {
   background: var(--white);
-  padding: clamp(84px, 12vh, 140px) 0
+  padding: clamp(92px, 10vh, 104px) 0 clamp(48px, 6.5vh, 80px)
 }
 
 .partner-grid {
@@ -1899,7 +1899,7 @@ header.scrolled .header-bar {
 /* ---------- Contact ---------- */
 .contact {
   background: var(--white);
-  padding: clamp(84px, 12vh, 140px) 0
+  padding: clamp(92px, 10vh, 104px) 0 clamp(48px, 6.5vh, 80px)
 }
 
 .contact-grid {
@@ -2136,14 +2136,14 @@ footer {
 }
 
 .footer-top {
-  padding: clamp(64px, 9vh, 104px) 0 0
+  padding: clamp(44px, 6vh, 72px) 0 0
 }
 
 .footer-grid {
   display: grid;
   grid-template-columns: 1.4fr 1fr 1.2fr 1fr;
   gap: 48px;
-  padding-bottom: 64px
+  padding-bottom: 44px
 }
 
 .footer-blurb {
@@ -2513,8 +2513,14 @@ footer ul a:hover {
     width: calc(100% - 36px)
   }
 
-  section {
-    scroll-margin-top: 84px
+  .about,
+  .services,
+  .process,
+  .projects,
+  .sectors,
+  .partners,
+  .contact {
+    padding: 84px 0 44px
   }
 
   .btn {

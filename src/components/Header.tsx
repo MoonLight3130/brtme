@@ -184,11 +184,11 @@ export default function Header() {
             <div className="menu-group">
               <h3>Services <sup>8</sup></h3>
               <ul>
-                <li><a href="#service-digital" data-activate="service-digital" data-service-link="Digital Infrastructure & ICT">Digital Infrastructure & ICT <span className="idx">01</span></a></li>
-                <li><a href="#service-network" data-activate="service-network" data-service-link="Network & Wireless">Network & Wireless <span className="idx">02</span></a></li>
-                <li><a href="#service-cyber" data-activate="service-cyber" data-service-link="Cybersecurity">Cybersecurity <span className="idx">03</span></a></li>
-                <li><a href="#service-cabling" data-activate="service-cabling" data-service-link="Structured Cabling">Structured Cabling <span className="idx">04</span></a></li>
-                <li><a href="#service-datacentre" data-activate="service-datacentre" data-service-link="Data Center Design & Build">Data Center Design & Build <span className="idx">05</span></a></li>
+                <li><a href="#service-network" data-activate="service-network" data-service-link="Network & Wireless">Network & Wireless <span className="idx">01</span></a></li>
+                <li><a href="#service-datacentre" data-activate="service-datacentre" data-service-link="Data Center Design & Build">Data Center Design & Build <span className="idx">02</span></a></li>
+                <li><a href="#service-digital" data-activate="service-digital" data-service-link="Digital Infrastructure & ICT">Digital Infrastructure & ICT <span className="idx">03</span></a></li>
+                <li><a href="#service-cyber" data-activate="service-cyber" data-service-link="Cybersecurity">Cybersecurity <span className="idx">04</span></a></li>
+                <li><a href="#service-cabling" data-activate="service-cabling" data-service-link="Structured Cabling">Structured Cabling <span className="idx">05</span></a></li>
                 <li><a href="#service-physical" data-activate="service-physical" data-service-link="Physical Security">Physical Security <span className="idx">06</span></a></li>
                 <li><a href="#service-av" data-activate="service-av" data-service-link="AV, IPTV & Control Rooms">AV, IPTV & Control Rooms <span className="idx">07</span></a></li>
                 <li><a href="#service-smart" data-activate="service-smart" data-service-link="Smart Building & Hospitality">Smart Building & Hospitality <span className="idx">08</span></a></li>

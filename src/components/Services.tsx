@@ -13,33 +13,12 @@ export default function Services() {
         </div>
 
         <div className="panels" id="panels">
-          <article className="panel active" id="service-digital">
-            <button type="button" className="panel-toggle" aria-expanded="true" aria-controls="panel-body-digital">
-              <span className="p-num">01</span><span className="p-vtitle">Digital Infrastructure & ICT</span><span className="p-plus" aria-hidden="true">+</span>
-            </button>
-            <div className="panel-body" id="panel-body-digital">
-              <p className="p-tag">Service · 01</p>
-              <h3>Digital Infrastructure & ICT</h3>
-              <p className="p-desc">The converged foundation everything else runs on: cloud, compute, networks and building systems engineered as one platform.</p>
-              <ul>
-                <li>Cloud connectivity, compute & storage</li>
-                <li>Enterprise networks & converged infrastructure</li>
-                <li>Professional services & project management</li>
-                <li>Lifecycle support & managed operations</li>
-              </ul>
-              <p className="p-outcome"><strong>Outcome:</strong> one architecture, one programme team, no gaps between packages.</p>
-              <div className="p-visual" data-tilt><img src={images.image02} alt="Smart building campus with connected server halls at night" width="830" height="945" loading="lazy" /></div>
-              <a className="btn btn-solid p-cta" href="#contact" data-service-link="Digital Infrastructure & ICT"><span className="btn-label">Discuss this service</span>
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7" /></svg></a>
-            </div>
-          </article>
-
-          <article className="panel" id="service-network">
-            <button type="button" className="panel-toggle" aria-expanded="false" aria-controls="panel-body-network">
-              <span className="p-num">02</span><span className="p-vtitle">Network & Wireless</span><span className="p-plus" aria-hidden="true">+</span>
+          <article className="panel active" id="service-network">
+            <button type="button" className="panel-toggle" aria-expanded="true" aria-controls="panel-body-network">
+              <span className="p-num">01</span><span className="p-vtitle">Network & Wireless</span><span className="p-plus" aria-hidden="true">+</span>
             </button>
             <div className="panel-body" id="panel-body-network">
-              <p className="p-tag">Service · 02</p>
+              <p className="p-tag">Service · 01</p>
               <h3>Network & Wireless</h3>
               <p className="p-desc">Intent-based enterprise networking with automation, analytics and assurance built in, on premises and in the cloud.</p>
               <ul>
@@ -56,12 +35,55 @@ export default function Services() {
             </div>
           </article>
 
+          <article className="panel" id="service-datacentre">
+            <button type="button" className="panel-toggle" aria-expanded="false" aria-controls="panel-body-datacentre">
+              <span className="p-num">02</span><span className="p-vtitle">Data Center Design & Build</span><span className="p-plus" aria-hidden="true">+</span>
+            </button>
+            <div className="panel-body" id="panel-body-datacentre">
+              <p className="p-tag">Service · 02</p>
+              <h3>Data Center Design & Build</h3>
+              <p className="p-desc">Facility engineering for AI-ready data centers: power, cooling, white space and operations, from micro to hyperscale-ready halls.</p>
+              <ul>
+                <li>Power: UPS, PDU, busbar, switchgear, generators</li>
+                <li>Cooling: chillers, CRAC, containment, liquid cooling</li>
+                <li>Fire suppression, VESDA, raised floors, racks</li>
+                <li>DCIM / EMS, edge, containerized & micro DCs</li>
+                <li>24/7 maintenance & DC operations</li>
+              </ul>
+              <p className="p-outcome"><strong>Outcome:</strong> commissioned capacity that stays available, efficiently.</p>
+              <div className="p-visual" data-tilt><img src={images.image06} alt="Data center aisle with rack rows and structured cabling" width="1600" height="728" loading="lazy" /></div>
+              <a className="btn btn-solid p-cta" href="#contact" data-service-link="Data Center Design & Build"><span className="btn-label">Discuss this service</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7" /></svg></a>
+            </div>
+          </article>
+
+          <article className="panel" id="service-digital">
+            <button type="button" className="panel-toggle" aria-expanded="false" aria-controls="panel-body-digital">
+              <span className="p-num">03</span><span className="p-vtitle">Digital Infrastructure & ICT</span><span className="p-plus" aria-hidden="true">+</span>
+            </button>
+            <div className="panel-body" id="panel-body-digital">
+              <p className="p-tag">Service · 03</p>
+              <h3>Digital Infrastructure & ICT</h3>
+              <p className="p-desc">The converged foundation everything else runs on: cloud, compute, networks and building systems engineered as one platform.</p>
+              <ul>
+                <li>Cloud connectivity, compute & storage</li>
+                <li>Enterprise networks & converged infrastructure</li>
+                <li>Professional services & project management</li>
+                <li>Lifecycle support & managed operations</li>
+              </ul>
+              <p className="p-outcome"><strong>Outcome:</strong> one architecture, one programme team, no gaps between packages.</p>
+              <div className="p-visual" data-tilt><img src={images.image02} alt="Smart building campus with connected server halls at night" width="830" height="945" loading="lazy" /></div>
+              <a className="btn btn-solid p-cta" href="#contact" data-service-link="Digital Infrastructure & ICT"><span className="btn-label">Discuss this service</span>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7" /></svg></a>
+            </div>
+          </article>
+
           <article className="panel" id="service-cyber">
             <button type="button" className="panel-toggle" aria-expanded="false" aria-controls="panel-body-cyber">
-              <span className="p-num">03</span><span className="p-vtitle">Cybersecurity</span><span className="p-plus" aria-hidden="true">+</span>
+              <span className="p-num">04</span><span className="p-vtitle">Cybersecurity</span><span className="p-plus" aria-hidden="true">+</span>
             </button>
             <div className="panel-body" id="panel-body-cyber">
-              <p className="p-tag">Service · 03</p>
+              <p className="p-tag">Service · 04</p>
               <h3>Cybersecurity</h3>
               <p className="p-desc">A full security practice across people, data, applications, network and endpoints, from strategy and GRC to SOC operations.</p>
               <ul>
@@ -80,10 +102,10 @@ export default function Services() {
 
           <article className="panel" id="service-cabling">
             <button type="button" className="panel-toggle" aria-expanded="false" aria-controls="panel-body-cabling">
-              <span className="p-num">04</span><span className="p-vtitle">Structured Cabling</span><span className="p-plus" aria-hidden="true">+</span>
+              <span className="p-num">05</span><span className="p-vtitle">Structured Cabling</span><span className="p-plus" aria-hidden="true">+</span>
             </button>
             <div className="panel-body" id="panel-body-cabling">
-              <p className="p-tag">Service · 04</p>
+              <p className="p-tag">Service · 05</p>
               <h3>Structured Cabling</h3>
               <p className="p-desc">Standards-led passive infrastructure for offices, campuses, hotels and data centers: the layer every other system depends on.</p>
               <ul>
@@ -95,28 +117,6 @@ export default function Services() {
               <p className="p-outcome"><strong>Outcome:</strong> documented, testable pathways that scale for decades.</p>
               <div className="p-visual" data-tilt><img src={images.image05} alt="Neatly dressed blue structured cabling bundles in a telecom room" width="1152" height="553" loading="lazy" /></div>
               <a className="btn btn-solid p-cta" href="#contact" data-service-link="Structured Cabling"><span className="btn-label">Discuss this service</span>
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7" /></svg></a>
-            </div>
-          </article>
-
-          <article className="panel" id="service-datacentre">
-            <button type="button" className="panel-toggle" aria-expanded="false" aria-controls="panel-body-datacentre">
-              <span className="p-num">05</span><span className="p-vtitle">Data Center Design & Build</span><span className="p-plus" aria-hidden="true">+</span>
-            </button>
-            <div className="panel-body" id="panel-body-datacentre">
-              <p className="p-tag">Service · 05</p>
-              <h3>Data Center Design & Build</h3>
-              <p className="p-desc">Facility engineering for AI-ready data centers: power, cooling, white space and operations, from micro to hyperscale-ready halls.</p>
-              <ul>
-                <li>Power: UPS, PDU, busbar, switchgear, generators</li>
-                <li>Cooling: chillers, CRAC, containment, liquid cooling</li>
-                <li>Fire suppression, VESDA, raised floors, racks</li>
-                <li>DCIM / EMS, edge, containerized & micro DCs</li>
-                <li>24/7 maintenance & DC operations</li>
-              </ul>
-              <p className="p-outcome"><strong>Outcome:</strong> commissioned capacity that stays available, efficiently.</p>
-              <div className="p-visual" data-tilt><img src={images.image06} alt="Data center aisle with rack rows and structured cabling" width="1600" height="728" loading="lazy" /></div>
-              <a className="btn btn-solid p-cta" href="#contact" data-service-link="Data Center Design & Build"><span className="btn-label">Discuss this service</span>
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7" /></svg></a>
             </div>
           </article>
