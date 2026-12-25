@@ -9,7 +9,7 @@ export default function Services() {
             <p className="eyebrow rv"><span className="sq"></span>Our Services <span aria-hidden="true">⁸</span></p>
             <h2 data-split>Everything connected. <span className="grad-text">One accountable team.</span></h2>
           </div>
-          <p className="lede rv">Eight service groups covering the full stack of a modern facility — select a panel to explore scope, sub-services and outcomes.</p>
+          <p className="lede rv">Eight service groups covering the full stack of a modern facility. Select a panel to explore scope, sub-services and outcomes.</p>
         </div>
 
         <div className="panels" id="panels">
@@ -18,9 +18,9 @@ export default function Services() {
               <span className="p-num">01</span><span className="p-vtitle">Digital Infrastructure & ICT</span><span className="p-plus" aria-hidden="true">+</span>
             </button>
             <div className="panel-body" id="panel-body-digital">
-              <p className="p-tag">Service — 01</p>
+              <p className="p-tag">Service · 01</p>
               <h3>Digital Infrastructure & ICT</h3>
-              <p className="p-desc">The converged foundation everything else runs on — cloud, compute, networks and building systems engineered as one platform.</p>
+              <p className="p-desc">The converged foundation everything else runs on: cloud, compute, networks and building systems engineered as one platform.</p>
               <ul>
                 <li>Cloud connectivity, compute & storage</li>
                 <li>Enterprise networks & converged infrastructure</li>
@@ -39,15 +39,15 @@ export default function Services() {
               <span className="p-num">02</span><span className="p-vtitle">Network & Wireless</span><span className="p-plus" aria-hidden="true">+</span>
             </button>
             <div className="panel-body" id="panel-body-network">
-              <p className="p-tag">Service — 02</p>
+              <p className="p-tag">Service · 02</p>
               <h3>Network & Wireless</h3>
-              <p className="p-desc">Intent-based enterprise networking with automation, analytics and assurance built in — on premises and in the cloud.</p>
+              <p className="p-desc">Intent-based enterprise networking with automation, analytics and assurance built in, on premises and in the cloud.</p>
               <ul>
                 <li>Enterprise LAN, Wi-Fi & SD-Access</li>
                 <li>SD-WAN & cloud wireless</li>
                 <li>IoT & industrial networking</li>
                 <li>Automation, orchestration & AIOps</li>
-                <li>Collaboration — calling, meetings, contact center</li>
+                <li>Collaboration: calling, meetings, contact center</li>
               </ul>
               <p className="p-outcome"><strong>Outcome:</strong> resilient connectivity people never have to think about.</p>
               <div className="p-visual" data-tilt><img src={images.image03} alt="Network switch with connected cables beneath a mesh of glowing nodes" width="216" height="180" loading="lazy" /></div>
@@ -61,9 +61,9 @@ export default function Services() {
               <span className="p-num">03</span><span className="p-vtitle">Cybersecurity</span><span className="p-plus" aria-hidden="true">+</span>
             </button>
             <div className="panel-body" id="panel-body-cyber">
-              <p className="p-tag">Service — 03</p>
+              <p className="p-tag">Service · 03</p>
               <h3>Cybersecurity</h3>
-              <p className="p-desc">A full security practice across people, data, applications, network and endpoints — from strategy and GRC to SOC operations.</p>
+              <p className="p-desc">A full security practice across people, data, applications, network and endpoints, from strategy and GRC to SOC operations.</p>
               <ul>
                 <li>NGFW / IPS & advanced threat prevention</li>
                 <li>SOC, SIEM & threat intelligence</li>
@@ -83,9 +83,9 @@ export default function Services() {
               <span className="p-num">04</span><span className="p-vtitle">Structured Cabling</span><span className="p-plus" aria-hidden="true">+</span>
             </button>
             <div className="panel-body" id="panel-body-cabling">
-              <p className="p-tag">Service — 04</p>
+              <p className="p-tag">Service · 04</p>
               <h3>Structured Cabling</h3>
-              <p className="p-desc">Standards-led passive infrastructure for offices, campuses, hotels and data centers — the layer every other system depends on.</p>
+              <p className="p-desc">Standards-led passive infrastructure for offices, campuses, hotels and data centers: the layer every other system depends on.</p>
               <ul>
                 <li>Office, campus, hotel & residential</li>
                 <li>Backbone, FTTH / FTTO & OSP</li>
@@ -104,9 +104,9 @@ export default function Services() {
               <span className="p-num">05</span><span className="p-vtitle">Data Center Design & Build</span><span className="p-plus" aria-hidden="true">+</span>
             </button>
             <div className="panel-body" id="panel-body-datacentre">
-              <p className="p-tag">Service — 05</p>
+              <p className="p-tag">Service · 05</p>
               <h3>Data Center Design & Build</h3>
-              <p className="p-desc">Facility engineering for AI-ready data centers — power, cooling, white space and operations, from micro to hyperscale-ready halls.</p>
+              <p className="p-desc">Facility engineering for AI-ready data centers: power, cooling, white space and operations, from micro to hyperscale-ready halls.</p>
               <ul>
                 <li>Power: UPS, PDU, busbar, switchgear, generators</li>
                 <li>Cooling: chillers, CRAC, containment, liquid cooling</li>
@@ -126,11 +126,11 @@ export default function Services() {
               <span className="p-num">06</span><span className="p-vtitle">Physical Security</span><span className="p-plus" aria-hidden="true">+</span>
             </button>
             <div className="panel-body" id="panel-body-physical">
-              <p className="p-tag">Service — 06</p>
+              <p className="p-tag">Service · 06</p>
               <h3>Physical Security</h3>
               <p className="p-desc">Video surveillance, analytics and identity-based access, unified into centralized security operations.</p>
               <ul>
-                <li>CCTV — panoramic, thermal & PTZ cameras</li>
+                <li>CCTV: panoramic, thermal & PTZ cameras</li>
                 <li>Built-in analytics & control rooms</li>
                 <li>Access control, visitor management & Face ID</li>
                 <li>ANPR & vehicle access systems</li>
@@ -147,7 +147,7 @@ export default function Services() {
               <span className="p-num">07</span><span className="p-vtitle">AV, IPTV & Control Rooms</span><span className="p-plus" aria-hidden="true">+</span>
             </button>
             <div className="panel-body" id="panel-body-av">
-              <p className="p-tag">Service — 07</p>
+              <p className="p-tag">Service · 07</p>
               <h3>AV, IPTV & Control Rooms</h3>
               <p className="p-desc">Meeting, ballroom and command environments where sight, sound and control are engineered together.</p>
               <ul>
@@ -168,9 +168,9 @@ export default function Services() {
               <span className="p-num">08</span><span className="p-vtitle">Smart Building & Hospitality</span><span className="p-plus" aria-hidden="true">+</span>
             </button>
             <div className="panel-body" id="panel-body-smart">
-              <p className="p-tag">Service — 08</p>
+              <p className="p-tag">Service · 08</p>
               <h3>Smart Building & Hospitality</h3>
-              <p className="p-desc">BMS, IoT and guest-room automation on an IP backbone — comfort for guests, control and energy insight for operators.</p>
+              <p className="p-desc">BMS, IoT and guest-room automation on an IP backbone, bringing comfort for guests plus control and energy insight for operators.</p>
               <ul>
                 <li>BMS, IoT & building automation</li>
                 <li>Guest-room management: lighting, HVAC, curtains, presence</li>
@@ -185,7 +185,7 @@ export default function Services() {
             </div>
           </article>
         </div>
-        <p className="services-note rv">Turnkey ICT or a single package — scope is shaped around your facility, programme and approved vendor list.</p>
+        <p className="services-note rv">Turnkey ICT or a single package. Scope is shaped around your facility, programme and approved vendor list.</p>
       </div>
     </section>
   );

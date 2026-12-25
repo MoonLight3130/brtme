@@ -9,7 +9,7 @@ export default function Process() {
                 <p className="eyebrow rv"><span className="sq"></span>How We Deliver</p>
                 <h2 data-split>Consult to commissioning, <span className="grad-text">then we stay.</span></h2>
               </div>
-              <p className="lede rv">End-to-end consultancy, design, engineering, implementation and lifecycle management — one team from first workshop to daily operations.</p>
+              <p className="lede rv">End-to-end consultancy, design, engineering, implementation and lifecycle management, with one team from first workshop to daily operations.</p>
             </div>
             <div className="steps">
               <div className="step rv"><div className="s-num">01</div><h3>Consult</h3><p>Strategy, assessments and architecture reviews grounded in your operational goals.</p><span className="s-bar"></span></div>

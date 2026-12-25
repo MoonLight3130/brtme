@@ -7,7 +7,7 @@ export default function Sectors() {
                 <p className="eyebrow rv"><span className="sq"></span>Sectors <span aria-hidden="true">⁶</span></p>
                 <h2 data-split>Built for environments where <span className="grad-text">failure is visible.</span></h2>
               </div>
-              <p className="lede rv">The same converged platform, shaped around what each sector cannot afford to lose — guest experience, public safety, uptime or trust.</p>
+              <p className="lede rv">The same converged platform, shaped around what each sector cannot afford to lose: guest experience, public safety, uptime or trust.</p>
             </div>
             <div className="ind-list">
               <a className="ind-row" href="#contact" data-service-link="Smart Building & Hospitality">
@@ -36,13 +36,13 @@ export default function Sectors() {
               </a>
               <a className="ind-row" href="#contact" data-service-link="Smart Building & Hospitality">
                 <span className="i-idx">05</span><h3>Smart Buildings & Campuses</h3>
-                <p>BMS, IoT, energy management and access systems on an IP backbone — efficient buildings, centrally operated.</p>
+                <p>BMS, IoT, energy management and access systems on an IP backbone: efficient buildings, centrally operated.</p>
                 <span className="i-focus">BMS · IoT · Energy</span>
                 <svg className="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M6 18L18 6M9 6h9v9"/></svg>
               </a>
               <a className="ind-row" href="#contact" data-service-link="Data Center Design & Build">
                 <span className="i-idx">06</span><h3>Aviation & Oil & Gas</h3>
-                <p>Ruggedized, relocatable and remote-site infrastructure — containerized and micro data centers for demanding environments.</p>
+                <p>Ruggedized, relocatable and remote-site infrastructure, including containerized and micro data centers for demanding environments.</p>
                 <span className="i-focus">Edge · Remote Sites</span>
                 <svg className="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M6 18L18 6M9 6h9v9"/></svg>
               </a>

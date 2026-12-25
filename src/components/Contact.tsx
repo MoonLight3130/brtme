@@ -7,7 +7,7 @@ export default function Contact() {
             <div>
               <p className="eyebrow rv"><span className="sq"></span>Contact Us</p>
               <h2 data-split>Start the <span className="grad-text">conversation.</span></h2>
-              <p className="lede rv">Tell us about the facility, programme or problem — a data center to build, a hotel to connect, a security operation to stand up. We'll respond with next steps.</p>
+              <p className="lede rv">Tell us about the facility, programme or problem: a data center to build, a hotel to connect, a security operation to stand up. We'll respond with next steps.</p>
               <ul className="contact-details">
                 <li className="rv"><a href="mailto:info@brtme.com"><span className="cd-label">Email</span><span className="cd-value">info@brtme.com</span></a></li>
                 <li className="rv" style={{ '--d': '.06s' } as CSSProperties}><a href="tel:+971505503091"><span className="cd-label">Mobile</span><span className="cd-value">+971 50 550 3091</span></a></li>
@@ -19,7 +19,7 @@ export default function Contact() {
             <div className="form-card rv">
               <form id="consult-form" noValidate>
                 <h3>Project enquiry</h3>
-                <p className="form-sub">Complete the form and we'll prepare an email to info@brtme.com in your mail app — nothing is sent until you press send there.</p>
+                <p className="form-sub">Complete the form and we'll prepare an email to info@brtme.com in your mail app. Nothing is sent until you press send there.</p>
 
                 <div className="field-row">
                   <div className="field" data-field="name">
@@ -52,7 +52,7 @@ export default function Contact() {
                       <option>Physical Security</option>
                       <option>AV, IPTV & Control Rooms</option>
                       <option>Smart Building & Hospitality</option>
-                      <option>Not sure yet — advise me</option>
+                      <option>Not sure yet, please advise</option>
                     </select>
                     <p className="error" role="alert">Please choose a service.</p>
                   </div>
@@ -60,7 +60,7 @@ export default function Contact() {
 
                 <div className="field" data-field="message">
                   <label htmlFor="f-message">About your project <span className="opt">(optional)</span></label>
-                  <textarea id="f-message" name="message" placeholder="Facility type, location, scale, timeline — or the problem you're trying to solve…"></textarea>
+                  <textarea id="f-message" name="message" placeholder="Facility type, location, scale, timeline, or the problem you're trying to solve…"></textarea>
                   <p className="error" role="alert">Please add a few more words, or leave this blank.</p>
                 </div>
 
@@ -73,7 +73,7 @@ export default function Contact() {
               <div className="success" id="form-success" hidden tabIndex={-1}>
                 <span className="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M4.5 12.5l5 5L19.5 7"/></svg></span>
                 <h3 id="success-title">Your enquiry is ready to send.</h3>
-                <p>We've opened your mail app with the enquiry addressed to <b>info@brtme.com</b> — just press send there. If it didn't open, copy the summary below and email it to us directly.</p>
+                <p>We've opened your mail app with the enquiry addressed to <b>info@brtme.com</b>. Just press send there. If it didn't open, copy the summary below and email it to us directly.</p>
                 <div className="summary" id="success-summary"></div>
                 <div className="success-actions">
                   <a className="btn btn-navy" id="mailto-again" href="mailto:info@brtme.com"><span className="btn-label">Open email again</span></a>

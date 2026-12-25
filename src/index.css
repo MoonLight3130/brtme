@@ -132,24 +132,14 @@ section {
   text-transform: uppercase;
   display: flex;
   align-items: center;
-  gap: 16px;
-}
-
-.eyebrow::before {
-  content: "";
-  width: 44px;
-  height: 1px;
-  background: currentColor;
-  opacity: .55;
-  flex: none
+  gap: 12px;
 }
 
 .eyebrow .sq {
   width: 7px;
   height: 7px;
   background: var(--grad);
-  flex: none;
-  margin-left: -8px
+  flex: none
 }
 
 .mono {
@@ -1196,14 +1186,6 @@ header.scrolled .header-bar {
   align-items: center
 }
 
-.services-note::before {
-  content: "";
-  width: 34px;
-  height: 1px;
-  background: var(--cyan-2);
-  flex: none
-}
-
 /* ---------- Process ---------- */
 .process {
   background: var(--paper);
@@ -1482,10 +1464,7 @@ header.scrolled .header-bar {
 }
 
 .pr-idx i {
-  width: 22px;
-  height: 1px;
-  background: var(--grad);
-  display: inline-block
+  display: none
 }
 
 .proj .pr-arrow {
@@ -1553,14 +1532,6 @@ header.scrolled .header-bar {
   letter-spacing: .19em;
   text-transform: uppercase;
   color: var(--teal-2);
-}
-
-.pr-metric::before {
-  content: "";
-  width: 26px;
-  height: 2px;
-  background: var(--grad);
-  flex: none
 }
 
 .proj h3 {
@@ -1657,14 +1628,6 @@ header.scrolled .header-bar {
   display: flex;
   gap: 12px;
   align-items: center
-}
-
-.projects-note::before {
-  content: "";
-  width: 34px;
-  height: 1px;
-  background: var(--cyan-2);
-  flex: none
 }
 
 /* ---------- Sectors ---------- */
@@ -2765,11 +2728,7 @@ footer ul a:hover {
 
   .eyebrow {
     letter-spacing: .22em;
-    gap: 12px
-  }
-
-  .eyebrow::before {
-    width: 30px
+    gap: 10px
   }
 
   .projects-head {

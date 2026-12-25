@@ -10,7 +10,7 @@ export default function About() {
                 <p className="eyebrow rv"><span className="sq"></span>About BR Technology</p>
                 <h2 data-split>One partner for the systems your building <span className="grad-text">runs on.</span></h2>
               </div>
-              <p className="lede rv">Cloud connectivity, enterprise networks, data center facilities, security and smart-building systems — designed and delivered as one converged platform, not a pile of disconnected packages.</p>
+              <p className="lede rv">Cloud connectivity, enterprise networks, data center facilities, security and smart-building systems, designed and delivered as one converged platform, not a pile of disconnected packages.</p>
             </div>
 
             <div className="about-grid">
@@ -24,11 +24,11 @@ export default function About() {
                   </div>
                   <div className="vm-row rv" style={{ '--d': '.08s' } as CSSProperties}>
                     <h3>Mission</h3>
-                    <p>To empower businesses and communities with <strong>innovative, secure, energy-efficient solutions</strong> — AI-ready data centers, digital infrastructure, smart buildings and cybersecurity that deliver measurable business value.</p>
+                    <p>To empower businesses and communities with <strong>innovative, secure, energy-efficient solutions</strong>: AI-ready data centers, digital infrastructure, smart buildings and cybersecurity that deliver measurable business value.</p>
                   </div>
                   <div className="vm-row rv" style={{ '--d': '.16s' } as CSSProperties}>
                     <h3>Objective</h3>
-                    <p>To be the <strong>preferred technology solutions provider</strong> for end-to-end consultancy, design, engineering, implementation and lifecycle management — built on operational excellence and long-term customer relationships.</p>
+                    <p>To be the <strong>preferred technology solutions provider</strong> for end-to-end consultancy, design, engineering, implementation and lifecycle management, built on operational excellence and long-term customer relationships.</p>
                   </div>
                 </div>
               </div>

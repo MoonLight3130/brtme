@@ -12,7 +12,7 @@ export default function Footer() {
                 </svg>
                 <span><span className="logo-name">BR Technology</span><span className="logo-sub">Design · Integrate · Deliver</span></span>
               </a>
-              <p className="footer-blurb">Intelligent infrastructure for connected businesses — digital infrastructure, data center facilities and building technology across the Middle East.</p>
+              <p className="footer-blurb">Intelligent infrastructure for connected businesses: digital infrastructure, data center facilities and building technology across the Middle East.</p>
               <div className="footer-contact">
                 <a href="mailto:info@brtme.com">info@brtme.com</a>
                 <a href="tel:+971505503091">+971 50 550 3091</a>

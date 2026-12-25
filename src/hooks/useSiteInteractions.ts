@@ -444,15 +444,15 @@ export function useSiteInteractions() {
         ];
         const completedRows = rows.filter((row) => row[1]);
 
-        successTitle.textContent = `Thanks, ${firstName} — your enquiry is ready to send.`;
+        successTitle.textContent = `Thanks, ${firstName}. Your enquiry is ready to send.`;
         summary.innerHTML = completedRows
           .map((row) => `<div><b>${escapeHtml(row[0])}:</b> ${escapeHtml(row[1])}</div>`)
           .join('');
-        lastEnquiry = `BR Technology — project enquiry\n${completedRows
+        lastEnquiry = `BR Technology: project enquiry\n${completedRows
           .map((row) => `${row[0]}: ${row[1]}`)
           .join('\n')}`;
 
-        const subject = `Project enquiry — ${service}${company ? ` (${company})` : ''}`;
+        const subject = `Project enquiry: ${service}${company ? ` (${company})` : ''}`;
         mailtoAgain.href = `mailto:info@brtme.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(lastEnquiry)}`;
         copyStatus.textContent = '';
         form.hidden = true;
@@ -466,8 +466,8 @@ export function useSiteInteractions() {
         onElement(copyButton, 'click', () => {
           const done = (ok: boolean) => {
             copyStatus.textContent = ok
-              ? 'Copied — paste it into an email to info@brtme.com to send your enquiry.'
-              : 'Copying was blocked by the browser — select the summary above and copy it manually.';
+              ? 'Copied. Paste it into an email to info@brtme.com to send your enquiry.'
+              : 'Copying was blocked by the browser. Select the summary above and copy it manually.';
           };
           if (navigator.clipboard?.writeText) {
             navigator.clipboard.writeText(lastEnquiry).then(
