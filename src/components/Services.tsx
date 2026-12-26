@@ -29,7 +29,9 @@ export default function Services() {
                 <li>Collaboration: calling, meetings, contact center</li>
               </ul>
               <p className="p-outcome"><strong>Outcome:</strong> resilient connectivity people never have to think about.</p>
-              <div className="p-visual" data-tilt><img src={images.image03} alt="Network switch with connected cables beneath a mesh of glowing nodes" width="216" height="180" loading="lazy" /></div>
+              <div className="p-visual" data-tilt>
+                <img src={images.image03}
+                  alt="Network switch with connected cables beneath a mesh of glowing nodes" width="216" height="180" loading="lazy" /></div>
               <a className="btn btn-solid p-cta" href="#contact" data-service-link="Network & Wireless"><span className="btn-label">Discuss this service</span>
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7" /></svg></a>
             </div>
@@ -51,7 +53,9 @@ export default function Services() {
                 <li>24/7 maintenance & DC operations</li>
               </ul>
               <p className="p-outcome"><strong>Outcome:</strong> commissioned capacity that stays available, efficiently.</p>
-              <div className="p-visual" data-tilt><img src={images.image06} alt="Data center aisle with rack rows and structured cabling" width="1600" height="728" loading="lazy" /></div>
+              <div className="p-visual" data-tilt><img
+                src='/src/assets/images/datacentre.webp'
+                alt="Data center aisle with rack rows and structured cabling" width="1600" height="728" loading="lazy" /></div>
               <a className="btn btn-solid p-cta" href="#contact" data-service-link="Data Center Design & Build"><span className="btn-label">Discuss this service</span>
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7" /></svg></a>
             </div>
@@ -179,7 +183,9 @@ export default function Services() {
                 <li>Mobile access & PMS integration</li>
               </ul>
               <p className="p-outcome"><strong>Outcome:</strong> efficient buildings and a seamless guest experience.</p>
-              <div className="p-visual" data-tilt><img src={images.image09} alt="A luxury hotel guest room managed by smart room automation" width="1600" height="738" loading="lazy" /></div>
+              <div className="p-visual" data-tilt><img
+                src='/src/assets/images/smartbuilding.webp'
+                alt="A luxury hotel guest room managed by smart room automation" width="1600" height="738" loading="lazy" /></div>
               <a className="btn btn-solid p-cta" href="#contact" data-service-link="Smart Building & Hospitality"><span className="btn-label">Discuss this service</span>
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7" /></svg></a>
             </div>
