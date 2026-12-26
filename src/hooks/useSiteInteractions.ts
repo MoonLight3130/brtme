@@ -13,7 +13,7 @@ type FieldElement = HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement;
  * The effect is cleanup-safe and idempotent under React StrictMode:
  * headline splitting is guarded, while listeners/observers/timers are removed.
  */
-export function useSiteInteractions() {
+export function useSiteInteractions(routeKey = '/') {
   useEffect(() => {
     const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     const finePointer = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
@@ -591,5 +591,5 @@ export function useSiteInteractions() {
       menuBtn?.setAttribute('aria-expanded', 'false');
       menuBtn?.setAttribute('aria-label', 'Open menu');
     };
-  }, []);
+  }, [routeKey]);
 }

@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom';
 import { images } from '../assets/images';
 import datacentreImg from '../assets/images/datacentre.webp';
 import smartbuildingImg from '../assets/images/smartbuilding.webp';
@@ -34,8 +35,11 @@ export default function Services() {
               <div className="p-visual" data-tilt>
                 <img src={images.image03}
                   alt="Network switch with connected cables beneath a mesh of glowing nodes" width="216" height="180" loading="lazy" /></div>
-              <a className="btn btn-solid p-cta" href="#contact" data-service-link="Network & Wireless"><span className="btn-label">Discuss this service</span>
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7" /></svg></a>
+              <div className="p-actions">
+                <a className="btn btn-solid p-cta" href="#contact" data-service-link="Network & Wireless"><span className="btn-label">Discuss this service</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7" /></svg></a>
+                <Link className="p-more" to="/services/network-and-wireless/">Explore Network & Wireless →</Link>
+              </div>
             </div>
           </article>
 
@@ -58,8 +62,11 @@ export default function Services() {
               <div className="p-visual" data-tilt><img
                 src={datacentreImg}
                 alt="Data center aisle with rack rows and structured cabling" width="1600" height="728" loading="lazy" /></div>
-              <a className="btn btn-solid p-cta" href="#contact" data-service-link="Data Center Design & Build"><span className="btn-label">Discuss this service</span>
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7" /></svg></a>
+              <div className="p-actions">
+                <a className="btn btn-solid p-cta" href="#contact" data-service-link="Data Center Design & Build"><span className="btn-label">Discuss this service</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7" /></svg></a>
+                <Link className="p-more" to="/services/data-centre-design-and-build/">Explore Data Centre Design & Build →</Link>
+              </div>
             </div>
           </article>
 
@@ -79,8 +86,11 @@ export default function Services() {
               </ul>
               <p className="p-outcome"><strong>Outcome:</strong> one architecture, one programme team, no gaps between packages.</p>
               <div className="p-visual" data-tilt><img src={images.image02} alt="Smart building campus with connected server halls at night" width="830" height="945" loading="lazy" /></div>
-              <a className="btn btn-solid p-cta" href="#contact" data-service-link="Digital Infrastructure & ICT"><span className="btn-label">Discuss this service</span>
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7" /></svg></a>
+              <div className="p-actions">
+                <a className="btn btn-solid p-cta" href="#contact" data-service-link="Digital Infrastructure & ICT"><span className="btn-label">Discuss this service</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7" /></svg></a>
+                <Link className="p-more" to="/services/digital-infrastructure-ict/">Explore Digital Infrastructure & ICT →</Link>
+              </div>
             </div>
           </article>
 
@@ -101,8 +111,11 @@ export default function Services() {
               </ul>
               <p className="p-outcome"><strong>Outcome:</strong> layered protection aligned to ISO 27001 and regional frameworks.</p>
               <div className="p-visual" data-tilt><img src={images.image04} alt="A cyber security operations hub with immersive dashboards and glowing workstations" width="1440" height="906" loading="lazy" /></div>
-              <a className="btn btn-solid p-cta" href="#contact" data-service-link="Cybersecurity"><span className="btn-label">Discuss this service</span>
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7" /></svg></a>
+              <div className="p-actions">
+                <a className="btn btn-solid p-cta" href="#contact" data-service-link="Cybersecurity"><span className="btn-label">Discuss this service</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7" /></svg></a>
+                <Link className="p-more" to="/services/cybersecurity/">Explore Cybersecurity →</Link>
+              </div>
             </div>
           </article>
 
@@ -122,8 +135,11 @@ export default function Services() {
               </ul>
               <p className="p-outcome"><strong>Outcome:</strong> documented, testable pathways that scale for decades.</p>
               <div className="p-visual" data-tilt><img src={images.image05} alt="Neatly dressed blue structured cabling bundles in a telecom room" width="1152" height="553" loading="lazy" /></div>
-              <a className="btn btn-solid p-cta" href="#contact" data-service-link="Structured Cabling"><span className="btn-label">Discuss this service</span>
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7" /></svg></a>
+              <div className="p-actions">
+                <a className="btn btn-solid p-cta" href="#contact" data-service-link="Structured Cabling"><span className="btn-label">Discuss this service</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7" /></svg></a>
+                <Link className="p-more" to="/services/structured-cabling/">Explore Structured Cabling →</Link>
+              </div>
             </div>
           </article>
 
@@ -143,8 +159,11 @@ export default function Services() {
               </ul>
               <p className="p-outcome"><strong>Outcome:</strong> one operational picture across every site and entry point.</p>
               <div className="p-visual" data-tilt><img src={images.image07} alt="PTZ surveillance camera over a city skyline above a monitoring control room" width="1164" height="1114" loading="lazy" /></div>
-              <a className="btn btn-solid p-cta" href="#contact" data-service-link="Physical Security"><span className="btn-label">Discuss this service</span>
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7" /></svg></a>
+              <div className="p-actions">
+                <a className="btn btn-solid p-cta" href="#contact" data-service-link="Physical Security"><span className="btn-label">Discuss this service</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7" /></svg></a>
+                <Link className="p-more" to="/services/physical-security/">Explore Physical Security →</Link>
+              </div>
             </div>
           </article>
 
@@ -164,8 +183,11 @@ export default function Services() {
               </ul>
               <p className="p-outcome"><strong>Outcome:</strong> spaces that present, decide and operate without friction.</p>
               <div className="p-visual" data-tilt><img src={images.image08} alt="A large operations centre with a video wall and rows of operator workstations" width="1600" height="836" loading="lazy" /></div>
-              <a className="btn btn-solid p-cta" href="#contact" data-service-link="AV, IPTV & Control Rooms"><span className="btn-label">Discuss this service</span>
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7" /></svg></a>
+              <div className="p-actions">
+                <a className="btn btn-solid p-cta" href="#contact" data-service-link="AV, IPTV & Control Rooms"><span className="btn-label">Discuss this service</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7" /></svg></a>
+                <Link className="p-more" to="/services/av-iptv-control-rooms/">Explore AV, IPTV & Control Rooms →</Link>
+              </div>
             </div>
           </article>
 
@@ -188,8 +210,11 @@ export default function Services() {
               <div className="p-visual" data-tilt><img
                 src={smartbuildingImg}
                 alt="A luxury hotel guest room managed by smart room automation" width="1600" height="738" loading="lazy" /></div>
-              <a className="btn btn-solid p-cta" href="#contact" data-service-link="Smart Building & Hospitality"><span className="btn-label">Discuss this service</span>
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7" /></svg></a>
+              <div className="p-actions">
+                <a className="btn btn-solid p-cta" href="#contact" data-service-link="Smart Building & Hospitality"><span className="btn-label">Discuss this service</span>
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7" /></svg></a>
+                <Link className="p-more" to="/services/smart-building-hospitality/">Explore Smart Building & Hospitality →</Link>
+              </div>
             </div>
           </article>
         </div>
