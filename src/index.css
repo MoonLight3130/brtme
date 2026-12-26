@@ -1797,10 +1797,6 @@ header.scrolled .header-bar {
   animation-name: logo-marquee-reverse
 }
 
-.logo-marquee:hover .logo-marquee-track {
-  animation-play-state: paused
-}
-
 .logo-marquee-item {
   display: flex;
   align-items: center;
