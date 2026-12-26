@@ -41,7 +41,7 @@ export default function Contact() {
                 <p className="error" role="alert">Please enter a valid contact number.</p>
               </div>
               <div className="field" data-field="company">
-                <label htmlFor="f-company">Company <span className="opt">(optional)</span></label>
+                <label htmlFor="f-company">Company <span className="req">*</span></label>
                 <input id="f-company" name="company" type="text" autoComplete="organization" placeholder="Your organisation" />
                 <p className="error" role="alert">Please enter your company name.</p>
               </div>
@@ -65,7 +65,7 @@ export default function Contact() {
             </div>
 
             <div className="field" data-field="message">
-              <label htmlFor="f-message">About your project <span className="opt"></span></label>
+              <label htmlFor="f-message">About your project <span className="req">*</span></label>
               <textarea id="f-message" name="message" placeholder="Facility type, location, scale, timeline, or the problem you're trying to solve…"></textarea>
               <p className="error" role="alert">Please add a few more words, or leave this blank.</p>
             </div>
