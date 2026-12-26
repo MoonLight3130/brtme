@@ -36,7 +36,7 @@ export default function About() {
             <div className="frame">
               <img src={images.image02} alt="An isometric smart building campus with server halls, CCTV and connected data streams at night" width="830" height="945" loading="lazy" />
             </div>
-            <div className="about-caption"><span>Intelligent Infrastructure</span><span>Digital Transformation</span><span>Sustainable Innovation</span></div>
+            <div className="about-caption"><span></span><span></span><span></span></div>
           </div>
         </div>
 

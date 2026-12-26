@@ -88,7 +88,7 @@ export default function Hero() {
 
         <div className="hero-copy">
 
-          <p className="eyebrow rv"><span className="sq"></span>BR Technology · Middle East</p>
+          <p className="eyebrow rv"><span className="sq"></span>BR Technology</p>
 
           <h1 data-split>Intelligent infrastructure for <span className="grad-text">connected businesses.</span></h1>
 
