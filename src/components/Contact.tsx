@@ -12,7 +12,7 @@ export default function Contact() {
             <li className="rv"><a href="mailto:info@brtme.com"><span className="cd-label">Email</span><span className="cd-value">info@brtme.com</span></a></li>
             <li className="rv" style={{ '--d': '.06s' } as CSSProperties}><a href="tel:+971505503091"><span className="cd-label">Mobile</span><span className="cd-value">+971 50 550 3091</span></a></li>
             <li className="rv" style={{ '--d': '.12s' } as CSSProperties}><a href="https://www.brtme.com" target="_blank" rel="noopener"><span className="cd-label">Web</span><span className="cd-value">www.brtme.com</span></a></li>
-            <li className="rv" style={{ '--d': '.18s' } as CSSProperties}><span className="cd-static"><span className="cd-label">Focus</span><span className="cd-value">Middle East</span></span></li>
+
           </ul>
         </div>
 
