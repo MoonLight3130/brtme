@@ -1,4 +1,9 @@
 import { useEffect } from 'react';
+import emailjs from '@emailjs/browser';
+
+const EMAILJS_SERVICE_ID = import.meta.env.VITE_EMAILJS_SERVICE_ID || 'service_0igh86h';
+const EMAILJS_TEMPLATE_ID = import.meta.env.VITE_EMAILJS_TEMPLATE_ID || 'template_wcczm6i';
+const EMAILJS_PUBLIC_KEY = import.meta.env.VITE_EMAILJS_PUBLIC_KEY || 'TS2QgRasTMNpMwFqd';
 
 type FieldKey = 'name' | 'email' | 'phone' | 'company' | 'service' | 'message';
 type FieldElement = HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement;
@@ -342,15 +347,19 @@ export function useSiteInteractions() {
       });
     }
 
-    /* ---------- Enquiry form: compose a mailto, never fake a send ---------- */
+    /* ---------- Enquiry form: send directly via EmailJS ---------- */
     const form = document.getElementById('consult-form') as HTMLFormElement | null;
     const success = document.getElementById('form-success');
     const summary = document.getElementById('success-summary');
     const successTitle = document.getElementById('success-title');
     const copyStatus = document.getElementById('copy-status');
     const mailtoAgain = document.getElementById('mailto-again') as HTMLAnchorElement | null;
+    const submitBtn = document.getElementById('submit-btn') as HTMLButtonElement | null;
+    const submitLabel = submitBtn?.querySelector<HTMLElement>('.btn-label') ?? null;
+    const sendError = document.getElementById('send-error');
     const serviceSelect = document.getElementById('f-service') as HTMLSelectElement | null;
     let lastEnquiry = '';
+    let isSubmitting = false;
 
     const inputs: Record<FieldKey, FieldElement | null> = {
       name: document.getElementById('f-name') as HTMLInputElement | null,
@@ -418,8 +427,14 @@ export function useSiteInteractions() {
     }[char] ?? char));
 
     if (form && success && summary && successTitle && copyStatus && mailtoAgain) {
-      onElement(form, 'submit', (event) => {
+      onElement(form, 'submit', async (event) => {
         event.preventDefault();
+        if (isSubmitting) return;
+        if (sendError) {
+          sendError.hidden = true;
+          sendError.textContent = '';
+        }
+
         let firstInvalid: FieldElement | null = null;
         (Object.keys(inputs) as FieldKey[]).forEach((key) => {
           if (!validateField(key) && !firstInvalid) firstInvalid = inputs[key];
@@ -451,21 +466,70 @@ export function useSiteInteractions() {
         ];
         const completedRows = rows.filter((row) => row[1]);
 
-        successTitle.textContent = `Thanks, ${firstName}. Your enquiry is ready to send.`;
-        summary.innerHTML = completedRows
-          .map((row) => `<div><b>${escapeHtml(row[0])}:</b> ${escapeHtml(row[1])}</div>`)
-          .join('');
         lastEnquiry = `BR Technology: project enquiry\n${completedRows
           .map((row) => `${row[0]}: ${row[1]}`)
           .join('\n')}`;
 
         const subject = `Project enquiry: ${service}${company ? ` (${company})` : ''}`;
-        mailtoAgain.href = `mailto:info@brtme.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(lastEnquiry)}`;
-        copyStatus.textContent = '';
-        form.hidden = true;
-        success.hidden = false;
-        success.focus();
-        mailtoAgain.click();
+        mailtoAgain.href = `mailto:baiju@brtme.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(lastEnquiry)}`;
+
+        isSubmitting = true;
+        if (submitBtn) submitBtn.disabled = true;
+        if (submitLabel) submitLabel.textContent = 'Sending enquiry...';
+
+        try {
+          if (!EMAILJS_SERVICE_ID || !EMAILJS_TEMPLATE_ID || !EMAILJS_PUBLIC_KEY) {
+            throw new Error('EmailJS environment variables are not configured.');
+          }
+          await emailjs.send(
+            EMAILJS_SERVICE_ID,
+            EMAILJS_TEMPLATE_ID,
+            {
+              name,
+              from_name: name,
+              email,
+              from_email: email,
+              reply_to: email,
+              phone,
+              contact_number: phone,
+              company: company || 'Not provided',
+              service,
+              message: message || 'No additional details provided.',
+              subject,
+              to_email: 'baiju@brtme.com',
+              summary: lastEnquiry,
+            },
+            { publicKey: EMAILJS_PUBLIC_KEY },
+          );
+
+          successTitle.textContent = `Thanks, ${firstName}. Your enquiry has been sent.`;
+          summary.innerHTML = completedRows
+            .map((row) => `<div><b>${escapeHtml(row[0])}:</b> ${escapeHtml(row[1])}</div>`)
+            .join('');
+          copyStatus.textContent = '';
+          form.hidden = true;
+          success.hidden = false;
+          success.focus();
+        } catch (error) {
+          const detail =
+            typeof error === 'object' && error !== null
+              ? ((error as { text?: string; message?: string }).text ||
+                (error as { message?: string }).message ||
+                '')
+              : '';
+          console.error('EmailJS send failed:', detail || error);
+          if (sendError) {
+            sendError.textContent = detail
+              ? `Could not send (${detail}). Please try again or email baiju@brtme.com directly.`
+              : 'Could not send right now. Please try again or email baiju@brtme.com directly.';
+            sendError.hidden = false;
+            sendError.style.display = 'block';
+          }
+        } finally {
+          isSubmitting = false;
+          if (submitBtn) submitBtn.disabled = false;
+          if (submitLabel) submitLabel.textContent = 'Send enquiry';
+        }
       });
 
       const copyButton = document.getElementById('copy-enquiry');
@@ -473,7 +537,7 @@ export function useSiteInteractions() {
         onElement(copyButton, 'click', () => {
           const done = (ok: boolean) => {
             copyStatus.textContent = ok
-              ? 'Copied. Paste it into an email to info@brtme.com to send your enquiry.'
+              ? 'Copied. Paste it into an email to baiju@brtme.com to send your enquiry.'
               : 'Copying was blocked by the browser. Select the summary above and copy it manually.';
           };
           if (navigator.clipboard?.writeText) {

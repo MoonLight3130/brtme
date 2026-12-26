@@ -19,7 +19,7 @@ export default function Contact() {
         <div className="form-card rv">
           <form id="consult-form" noValidate>
             <h3>Project enquiry</h3>
-            <p className="form-sub">Complete the form and we'll prepare an email to info@brtme.com in your mail app. Nothing is sent until you press send there.</p>
+            <p className="form-sub">Complete the form and send your enquiry directly to our team at baiju@brtme.com.</p>
 
             <div className="field-row">
               <div className="field" data-field="name">
@@ -70,19 +70,20 @@ export default function Contact() {
               <p className="error" role="alert">Please add a few more words, or leave this blank.</p>
             </div>
 
-            <button className="btn btn-navy submit-btn" type="submit"><span className="btn-label">Prepare my enquiry email</span>
+            <button className="btn btn-navy submit-btn" id="submit-btn" type="submit"><span className="btn-label">Send enquiry</span>
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7" /></svg>
             </button>
-            <p className="form-note">This form composes an email in your own mail app. It does not send or store anything on this page.</p>
+            <p className="error" id="send-error" role="alert" hidden></p>
+            <p className="form-note">Your enquiry will be delivered directly to baiju@brtme.com.</p>
           </form>
 
           <div className="success" id="form-success" hidden tabIndex={-1}>
             <span className="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M4.5 12.5l5 5L19.5 7" /></svg></span>
-            <h3 id="success-title">Your enquiry is ready to send.</h3>
-            <p>We've opened your mail app with the enquiry addressed to <b>info@brtme.com</b>. Just press send there. If it didn't open, copy the summary below and email it to us directly.</p>
+            <h3 id="success-title">Your enquiry has been sent.</h3>
+            <p>We've sent your enquiry directly to <b>baiju@brtme.com</b> and will respond with next steps. You can also keep or copy the summary below for your records.</p>
             <div className="summary" id="success-summary"></div>
             <div className="success-actions">
-              <a className="btn btn-navy" id="mailto-again" href="mailto:info@brtme.com"><span className="btn-label">Open email again</span></a>
+              <a className="btn btn-navy" id="mailto-again" href="mailto:baiju@brtme.com"><span className="btn-label">Open in email app</span></a>
               <button className="btn btn-line" type="button" id="copy-enquiry"><span className="btn-label">Copy enquiry</span></button>
               <button className="btn btn-line" type="button" id="send-another"><span className="btn-label">Write another</span></button>
             </div>

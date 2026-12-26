@@ -155,7 +155,7 @@ export default function Header() {
             <ul className="nav-links">
               <li><a href="#about" data-nav="about">About</a></li>
               <li><a href="#services" data-nav="services">Services</a></li>
-              <li><a href="#projects" data-nav="projects">Projects</a></li>
+
               <li><a href="#sectors" data-nav="sectors">Sectors</a></li>
               <li><a href="#partners" data-nav="partners">Ecosystem</a></li>
             </ul>
@@ -176,7 +176,7 @@ export default function Header() {
               <ul className="big">
                 <li><a href="#about">About <span className="idx">01</span></a></li>
                 <li><a href="#services">Services <span className="idx">02</span></a></li>
-                <li><a href="#projects">Projects <span className="idx">03</span></a></li>
+
                 <li><a href="#sectors">Sectors <span className="idx">04</span></a></li>
                 <li><a href="#contact">Contact <span className="idx">05</span></a></li>
               </ul>

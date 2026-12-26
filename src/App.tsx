@@ -4,7 +4,6 @@ import Marquee from './components/Marquee';
 import About from './components/About';
 import Services from './components/Services';
 import Process from './components/Process';
-import Projects from './components/Projects';
 import Sectors from './components/Sectors';
 import Partners from './components/Partners';
 import SplitCta from './components/SplitCta';
@@ -24,7 +23,7 @@ export default function App() {
         <About />
         <Services />
         <Process />
-        <Projects />
+
         <Sectors />
         <Partners />
         <SplitCta />
