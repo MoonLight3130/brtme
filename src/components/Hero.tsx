@@ -88,11 +88,11 @@ export default function Hero() {
 
         <div className="hero-copy">
 
-          <p className="eyebrow rv"><span className="sq"></span>BR Technology — Middle East</p>
+          <p className="eyebrow rv"><span className="sq"></span>BR Technology · Middle East</p>
 
           <h1 data-split>Intelligent infrastructure for <span className="grad-text">connected businesses.</span></h1>
 
-          <p className="hero-sub rv" style={{ '--d': '.3s' } as CSSProperties}>We integrate <strong>digital infrastructure, data center facilities and building technology</strong> — consultancy, design, engineering, implementation and lifecycle management, end to end.</p>
+          <p className="hero-sub rv" style={{ '--d': '.3s' } as CSSProperties}>We integrate <strong>digital infrastructure, data center facilities and building technology</strong> consultancy, design, engineering, implementation and lifecycle management, end to end.</p>
 
           <div className="hero-ctas rv" style={{ '--d': '.42s' } as CSSProperties}>
 
@@ -108,7 +108,7 @@ export default function Hero() {
 
           <div className="hero-tags rv" style={{ '--d': '.54s' } as CSSProperties} aria-label="Focus areas">
 
-            <span>AI-Ready Data Centers</span><span>Smart Buildings</span><span className="hero-tag-mobile">Cybersecurity</span><span>Critical Infrastructure</span>
+            <span>AI Ready Data Centers</span><span>Smart Buildings</span><span className="hero-tag-mobile">Cybersecurity</span><span>Critical Infrastructure</span>
 
           </div>
 

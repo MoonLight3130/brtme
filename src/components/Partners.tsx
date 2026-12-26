@@ -7,9 +7,9 @@ export default function Partners() {
             <div className="section-head">
               <div>
                 <p className="eyebrow rv"><span className="sq"></span>Technology Ecosystem</p>
-                <h2 data-split>Best-of-breed platforms, <span className="grad-text">integrated by us.</span></h2>
+                <h2 data-split>Best of breed platforms, <span className="grad-text">integrated by us.</span></h2>
               </div>
-              <p className="lede rv">Solutions are built from a broad technology ecosystem and aligned to each client's approved vendor list, never a single-vendor lock-in.</p>
+              <p className="lede rv">Solutions are built from a broad technology ecosystem and aligned to each client's approved vendor list, never a single vendor lock in.</p>
             </div>
             <div className="partner-grid">
               <div className="partner-group rv">

@@ -18,7 +18,7 @@ export default function Sectors() {
           </a>
           <a className="ind-row" href="#contact" data-service-link="Cybersecurity">
             <span className="i-idx">02</span><h3>Government</h3>
-            <p>Cyber operations hubs, courtrooms and critical-infrastructure monitoring with security designed into every layer.</p>
+            <p>Cyber operations hubs, courtrooms and critical infrastructure monitoring with security designed into every layer.</p>
             <span className="i-focus">Critical Infrastructure</span>
             <svg className="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M6 18L18 6M9 6h9v9" /></svg>
           </a>
@@ -30,7 +30,7 @@ export default function Sectors() {
           </a>
           <a className="ind-row" href="#contact" data-service-link="Data Center Design & Build">
             <span className="i-idx">04</span><h3>Data Centers &amp; Hyperscalers</h3>
-            <p>AI-ready facilities, hyperscale, edge and containerized data centers, and the power, cooling and operations to keep them available.</p>
+            <p>AI ready facilities, hyperscale, edge and containerized data centers, and the power, cooling and operations to keep them available.</p>
             <span className="i-focus">ㅤPower · Cooling · DCIM</span>
             <svg className="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M6 18L18 6M9 6h9v9" /></svg>
           </a>

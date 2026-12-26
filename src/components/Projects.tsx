@@ -27,7 +27,7 @@ const PROJECTS: ProjectItem[] = [
     idx: 'P.01 · Hospitality',
     metric: '1000+ keys · 1,800 IPTV endpoints · 2,500 speakers',
     title: 'Jewel of the Creek · Phase 1',
-    scope: 'Turnkey ICT for a 1000+ key hotel across five buildings: converged network architecture, HITV/IPTV and broadcast infrastructure, ballroom and meeting-room AV with complete automation, centralized background music, physical security and access control.',
+    scope: 'Turnkey ICT for a 1000+ key hotel across five buildings: converged network architecture, HITV/IPTV and broadcast infrastructure, ballroom and meeting room AV with complete automation, centralized background music, physical security and access control.',
     tags: ['Converged Network', 'IPTV / HITV', 'AV & BGM'],
   },
   {
@@ -39,9 +39,9 @@ const PROJECTS: ProjectItem[] = [
     width: 1440,
     height: 906,
     idx: 'P.02 · Utilities',
-    metric: 'City-wide substation monitoring',
+    metric: 'City wide substation monitoring',
     title: 'DEWA Cyber Security Operations Hub',
-    scope: 'Complete design and build including fit-out, with immersive narrow-pixel LED dashboards monitoring city-wide substations.',
+    scope: 'Complete design and build including fit out, with immersive narrow pixel LED dashboards monitoring city wide substations.',
     tags: ['Security', 'LED Dashboards', 'Design & Build'],
   },
   {
@@ -54,7 +54,7 @@ const PROJECTS: ProjectItem[] = [
     idx: 'P.03 · Data Center',
     metric: '1,200 sq m · 4.95 MW · 2017',
     title: 'DEWA / Moro Data Center Hub',
-    scope: 'Network, wireless, collaboration and robust security for a cloud and colocation hub supporting smart-city services across the UAE and region.',
+    scope: 'Network, wireless, collaboration and robust security for a cloud and colocation hub supporting smart city services across the UAE and region.',
     tags: ['LAN & Wireless', 'Security', 'Cloud Context'],
   },
   {
@@ -109,7 +109,7 @@ const PROJECTS: ProjectItem[] = [
     idx: 'P.07 · Operations',
     metric: 'NOC · KPIs & analytics',
     title: 'Emaar Network Operation Center',
-    scope: 'Complete design and build including fit-out: AV-over-IP, collaboration and huddle spaces, dashboards and analytics, managed operations support.',
+    scope: 'Complete design and build including fit out: AV over IP, collaboration and huddle spaces, dashboards and analytics, managed operations support.',
     tags: ['NOC', 'AV over IP', 'Dashboards'],
   },
   {
@@ -137,7 +137,7 @@ export default function Projects() {
             <p className="eyebrow rv"><span className="sq"></span>Projects Delivered · Turnkey ICT</p>
             <h2 data-split>Selected work, <span className="grad-text">delivered end to end.</span></h2>
           </div>
-          <p className="lede rv">Hotels, utilities, courts, experience centers and operations hubs: converged networks, security, AV and smart-building systems under one programme.</p>
+          <p className="lede rv">Hotels, utilities, courts, experience centers and operations hubs: converged networks, security, AV and smart building systems under one programme.</p>
         </div>
 
         <div className="proj-grid">
