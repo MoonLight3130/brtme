@@ -284,8 +284,8 @@ header.scrolled .header-bar {
 }
 
 .logo-mark {
-  width: 46px;
-  height: 39px;
+  width: 72px;
+  height: 34px;
   flex: none
 }
 
@@ -2618,8 +2618,8 @@ footer ul a:hover {
   }
 
   .logo-mark {
-    width: 40px;
-    height: 34px
+    width: 62px;
+    height: 29px
   }
 
   .header-bar {
@@ -2893,8 +2893,8 @@ footer ul a:hover {
   }
 
   .logo-mark {
-    width: 34px;
-    height: 29px
+    width: 54px;
+    height: 25px
   }
 
   .hero h1 {

@@ -123,10 +123,9 @@ export default function Header() {
       >
         <div className="header-bar">
           <a className="logo" href="#top" aria-label="BR Technology, back to top">
-            <svg className="logo-mark" viewBox="0 0 60 50" aria-hidden="true">
-              <defs><linearGradient id="lg-r" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="#00b4e6" /><stop offset="1" stopColor="#00c48c" /></linearGradient></defs>
-              <path d="M4 4h16c7 0 11 3.4 11 9 0 3.8-2 6.6-5.2 8.2C30 23 32.6 26 32.6 30.4 32.6 37.4 27 41 19 41H4V4zm8.4 8v6.4h7c2.6 0 4-1.2 4-3.2s-1.4-3.2-4-3.2h-7zm0 13.6V33h7.8c3 0 4.6-1.4 4.6-3.7s-1.6-3.7-4.6-3.7h-7.8z" fill="#ffffff" />
-              <path d="M34 4h11.6c6.8 0 10.9 3.6 10.9 9.4 0 4.6-2.7 8-7 9.3L57 41h-9.6l-6.6-16.6h-2.4V41H34V4zm8.4 7.6v6h4.4c2.7 0 4.2-1.1 4.2-3s-1.5-3-4.2-3h-4.4z" fill="url(#lg-r)" transform="translate(-4 0)" />
+            <svg className="logo-mark" viewBox="0 0 2000 938" aria-hidden="true">
+              <path fill="#ffffff" fillRule="evenodd" d="M0 0L512 2L556 12L598 30L642 60L670 88L700 130L722 176L734 216L742 272L740 326L728 368L716 392L692 424L654 454L654 458L686 480L726 524L754 574L768 620L772 646L770 720L756 772L734 812L712 844L688 868L652 894L604 918L546 934L520 938L0 938Z M622 0L1120 0L1148 4L1214 24L1266 54L1306 90L1336 130L1360 178L1372 216L1380 262L1380 342L1372 388L1360 426L1326 490L1300 522L1272 548L1222 582L1142 616L1388 938L1200 938L1118 938L1114 934L764 468L744 446L760 432L1058 432L1110 414L1144 386L1158 366L1170 336L1172 284L1164 254L1154 234L1118 196L1098 186L1068 178L760 178L752 148L732 110L714 86L678 48L674 48Z M200 178L198 386L440 386L476 374L498 356L506 350L522 324L530 292L530 274L518 232L482 194L436 178Z M200 556L198 764L492 764L520 754L540 738L564 696L568 644L552 598L522 568L486 556Z" />
+              <path fill="#03c6bb" d="M1278 0L1900 0L1946 14L1982 48L1994 72L2000 96L2000 178L1738 178L1738 676L1738 938L1540 938L1540 178L1408 178L1404 168Z" />
             </svg>
             <span><span className="logo-name">BR Technology</span><span className="logo-sub">Design · Integrate · Deliver</span></span>
           </a>
