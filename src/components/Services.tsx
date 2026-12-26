@@ -1,4 +1,6 @@
 import { images } from '../assets/images';
+import datacentreImg from '../assets/images/datacentre.webp';
+import smartbuildingImg from '../assets/images/smartbuilding.webp';
 
 export default function Services() {
   return (
@@ -54,7 +56,7 @@ export default function Services() {
               </ul>
               <p className="p-outcome"><strong>Outcome:</strong> commissioned capacity that stays available, efficiently.</p>
               <div className="p-visual" data-tilt><img
-                src='/src/assets/images/datacentre.webp'
+                src={datacentreImg}
                 alt="Data center aisle with rack rows and structured cabling" width="1600" height="728" loading="lazy" /></div>
               <a className="btn btn-solid p-cta" href="#contact" data-service-link="Data Center Design & Build"><span className="btn-label">Discuss this service</span>
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7" /></svg></a>
@@ -184,7 +186,7 @@ export default function Services() {
               </ul>
               <p className="p-outcome"><strong>Outcome:</strong> efficient buildings and a seamless guest experience.</p>
               <div className="p-visual" data-tilt><img
-                src='/src/assets/images/smartbuilding.webp'
+                src={smartbuildingImg}
                 alt="A luxury hotel guest room managed by smart room automation" width="1600" height="738" loading="lazy" /></div>
               <a className="btn btn-solid p-cta" href="#contact" data-service-link="Smart Building & Hospitality"><span className="btn-label">Discuss this service</span>
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7" /></svg></a>
