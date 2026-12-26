@@ -1,34 +1,13 @@
-import { useState, useEffect, useRef } from 'react';
+import { useState, useEffect } from 'react';
 
 export default function Header() {
   const [isPastHero, setIsPastHero] = useState(false);
-  const [hidden, setHidden] = useState(false);
-  const lastScrollY = useRef(0);
 
   useEffect(() => {
     const onScroll = () => {
-      const currentY = window.scrollY;
-      const menuOverlay = document.getElementById('menu-overlay');
-      const isMenuOpen = menuOverlay && !menuOverlay.hasAttribute('hidden');
-
       // Switch from flat hero navbar to oval pill navbar after scrolling past hero threshold
       const pastHeroThreshold = window.innerHeight * 0.65;
-      setIsPastHero(currentY > pastHeroThreshold);
-
-      if (isMenuOpen || currentY <= pastHeroThreshold) {
-        setHidden(false);
-        lastScrollY.current = currentY;
-        return;
-      }
-
-      // Hide when scrolling down in lower sections, show when scrolling up
-      if (currentY > lastScrollY.current) {
-        setHidden(true);
-      } else if (currentY < lastScrollY.current) {
-        setHidden(false);
-      }
-
-      lastScrollY.current = currentY;
+      setIsPastHero(window.scrollY > pastHeroThreshold);
     };
 
     onScroll();
@@ -140,7 +119,7 @@ export default function Header() {
 
       <header
         id="site-header"
-        className={`${isPastHero ? 'is-pill' : ''} ${hidden ? 'nav-hidden' : ''}`.trim()}
+        className={isPastHero ? 'is-pill' : ''}
       >
         <div className="header-bar">
           <a className="logo" href="#top" aria-label="BR Technology, back to top">

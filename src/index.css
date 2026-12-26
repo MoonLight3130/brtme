@@ -1176,7 +1176,7 @@ header.scrolled .header-bar {
   width: 160px;
   height: 134px;
   object-fit: cover;
-  transform: rotate(-3deg);
+  transform: none;
   box-shadow: 0 34px 60px -22px rgba(0, 0, 0, .7);
   border: 1px solid rgba(255, 255, 255, .25);
 }
@@ -1756,73 +1756,125 @@ header.scrolled .header-bar {
   color: var(--teal-2)
 }
 
-/* ---------- Partner ecosystem ---------- */
+/* ---------- Partner ecosystem: logo marquee ---------- */
 .partners {
+  position: relative;
+  overflow: hidden;
   background: var(--white);
   padding: clamp(92px, 10vh, 104px) 0 clamp(48px, 6.5vh, 80px)
 }
 
-.partner-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  border-top: 1px solid var(--line)
-}
-
-.partner-group {
-  padding: 36px 32px 40px 0;
-  border-bottom: 1px solid var(--line)
-}
-
-.partner-group:not(:nth-child(3n+1)) {
-  padding-left: 32px;
-  border-left: 1px solid var(--line)
-}
-
-.partner-group h3 {
-  font-family: "IBM Plex Mono", monospace;
-  font-size: .74rem;
-  font-weight: 600;
-  letter-spacing: .3em;
-  text-transform: uppercase;
-  color: var(--cyan);
-  margin-bottom: 22px;
+.logo-marquee {
+  margin-top: clamp(36px, 6vh, 64px);
   display: flex;
-  justify-content: space-between;
-  gap: 14px;
+  flex-direction: column;
+  gap: clamp(34px, 5.5vh, 58px);
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent)
 }
 
-.partner-group h3 .n {
-  color: var(--muted)
+.logo-marquee-row {
+  overflow: hidden
 }
 
-.partner-names {
+.logo-marquee-track {
   display: flex;
-  flex-wrap: wrap;
-  gap: 9px
+  width: max-content;
+  align-items: center;
+  animation: logo-marquee 52s linear infinite;
+  will-change: transform
 }
 
-.partner-names span {
-  font-weight: 600;
-  font-size: 1rem;
-  color: var(--navy);
-  border: 1px solid var(--line);
-  padding: 9px 14px;
-  transition: background .4s var(--ease), color .4s, border-color .4s, transform .4s var(--ease);
+.logo-marquee-row:nth-child(2) .logo-marquee-track {
+  animation-duration: 60s
 }
 
-.partner-names span:hover {
-  background: var(--navy);
-  color: #fff;
-  border-color: var(--navy);
-  transform: translateY(-2px)
+.logo-marquee-row:nth-child(3) .logo-marquee-track {
+  animation-duration: 56s
+}
+
+.logo-marquee-track.reverse {
+  animation-name: logo-marquee-reverse
+}
+
+.logo-marquee:hover .logo-marquee-track {
+  animation-play-state: paused
+}
+
+.logo-marquee-item {
+  display: flex;
+  align-items: center;
+  flex: none
+}
+
+.logo-marquee-item .logo-img {
+  height: 34px;
+  width: auto;
+  max-width: 230px;
+  object-fit: contain;
+  margin: 0 clamp(30px, 3.4vw, 54px);
+  user-select: none
+}
+
+.logo-marquee-item .logo-img.tall {
+  height: 52px;
+  max-width: 190px
+}
+
+.logo-marquee-sep {
+  flex: none;
+  width: 2px;
+  height: 30px;
+  background: var(--teal-2)
+}
+
+@keyframes logo-marquee {
+  from {
+    transform: translateX(0)
+  }
+
+  to {
+    transform: translateX(-50%)
+  }
+}
+
+@keyframes logo-marquee-reverse {
+  from {
+    transform: translateX(-50%)
+  }
+
+  to {
+    transform: translateX(0)
+  }
 }
 
 .partners-note {
-  margin-top: 28px;
+  margin-top: clamp(36px, 6vh, 56px);
   color: var(--muted);
   font-size: .95rem;
   max-width: 72ch;
   line-height: 1.65
+}
+
+@media (max-width:640px) {
+  .logo-marquee {
+    gap: 30px
+  }
+
+  .logo-marquee-item .logo-img {
+    height: 26px;
+    max-width: 170px;
+    margin: 0 24px
+  }
+
+  .logo-marquee-item .logo-img.tall {
+    height: 40px;
+    max-width: 140px
+  }
+
+  .logo-marquee-sep {
+    height: 24px
+  }
 }
 
 /* ---------- Split closing CTA ---------- */
@@ -2287,19 +2339,16 @@ footer ul a:hover {
     border-left: 0
   }
 
-  .steps,
-  .partner-grid {
+  .steps {
     grid-template-columns: repeat(2, 1fr)
   }
 
-  .step:not(:nth-child(3n+1)),
-  .partner-group:not(:nth-child(3n+1)) {
+  .step:not(:nth-child(3n+1)) {
     padding-left: 0;
     border-left: 0
   }
 
-  .step:nth-child(2n),
-  .partner-group:nth-child(2n) {
+  .step:nth-child(2n) {
     padding-left: 32px;
     border-left: 1px solid var(--line)
   }
@@ -2671,8 +2720,7 @@ footer ul a:hover {
   }
 
   .stats-grid,
-  .steps,
-  .partner-grid {
+  .steps {
     grid-template-columns: 1fr
   }
 
@@ -2680,14 +2728,12 @@ footer ul a:hover {
     padding: 28px 0 24px
   }
 
-  .step,
-  .partner-group {
+  .step {
     padding: 28px 0 32px
   }
 
   .stat,
-  .step,
-  .partner-group {
+  .step {
     padding-left: 0 !important;
     border-left: 0 !important
   }
@@ -2876,6 +2922,10 @@ footer ul a:hover {
 }
 
 @media (prefers-reduced-motion:reduce) {
+  .logo-marquee-track {
+    animation: none !important
+  }
+
   html {
     scroll-behavior: auto
   }
