@@ -8,14 +8,14 @@ export default function About() {
         <div className="section-head">
           <div>
             <p className="eyebrow rv"><span className="sq"></span>About BR Technology</p>
-            <h2 data-split>One partner for the systems your building <span className="grad-text">runs on.</span></h2>
+            <h2 data-split>One partner for the systems that power <span className="grad-text">your building.</span></h2>
           </div>
-          <p className="lede rv">Cloud connectivity, enterprise networks, data center facilities, security and smart building systems, designed and delivered as one converged platform, not a pile of disconnected packages.</p>
+          <p className="lede rv">From cloud connectivity and enterprise networks to data centre infrastructure, security and smart building systems, we design and deliver fully integrated solutions that work together seamlessly.</p>
         </div>
 
         <div className="about-grid">
           <div className="about-copy">
-            <p className="lead rv"><strong>BR Technology integrates digital infrastructure, data center facilities and building technology</strong> to support businesses across the Middle East.</p>
+            <p className="lead rv"><strong>BR Technology brings digital infrastructure, data center solutions and intelligent building technologies together to create secure, </strong>resilient and future-ready environments for businesses across the Middle East.</p>
             <p className="body rv">From immediate ICT and ELV work to long term programmes in AI data centers, critical infrastructure and smart building technologies, we stay accountable through consultancy, design, engineering, implementation and lifecycle management.</p>
             <div className="vm-list">
               <div className="vm-row rv">
