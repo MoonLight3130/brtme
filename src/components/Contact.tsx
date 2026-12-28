@@ -19,7 +19,7 @@ export default function Contact() {
         <div className="form-card rv">
           <form id="consult-form" noValidate>
             <h3>Project enquiry</h3>
-            <p className="form-sub">Complete the form and send your enquiry directly to our team at baiju@brtme.com.</p>
+            <p className="form-sub">Tell us about your project. Our team will be in touch.</p>
 
             <div className="field-row">
               <div className="field" data-field="name">
@@ -74,13 +74,13 @@ export default function Contact() {
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7" /></svg>
             </button>
             <p className="error" id="send-error" role="alert" hidden></p>
-            <p className="form-note">Your enquiry will be delivered directly to baiju@brtme.com.</p>
+            <p className="form-note"></p>
           </form>
 
           <div className="success" id="form-success" hidden tabIndex={-1}>
             <span className="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M4.5 12.5l5 5L19.5 7" /></svg></span>
             <h3 id="success-title">Your enquiry has been sent.</h3>
-            <p>We've sent your enquiry directly to <b>baiju@brtme.com</b> and will respond with next steps. You can also keep or copy the summary below for your records.</p>
+            <p><b></b></p>
             <div className="summary" id="success-summary"></div>
             <div className="success-actions">
               <a className="btn btn-navy" id="mailto-again" href="mailto:baiju@brtme.com"><span className="btn-label">Open in email app</span></a>
