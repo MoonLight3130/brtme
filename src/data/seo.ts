@@ -32,7 +32,7 @@ export function buildOrganizationSchema() {
     '@id': `${SITE_URL}/#organization`,
     name: SITE_NAME,
     url: `${SITE_URL}/`,
-    logo: `${SITE_URL}/favicon-192.png`,
+    logo: `${SITE_URL}/favicon.png`,
     email: CONTACT_EMAIL,
     telephone: CONTACT_PHONE_E164,
     areaServed: [
